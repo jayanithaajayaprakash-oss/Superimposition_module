@@ -1,0 +1,14011 @@
+{
+ "synthetic": true,
+ "seed": 42,
+ "noise_sigma_mm": 5.0,
+ "points": 798974,
+ "clutter_points": 15666,
+ "elements": {
+  "A1_Pile_1": {
+   "type": "Pile",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "A1_Pile_2": {
+   "type": "Pile",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "A1_Pile_3": {
+   "type": "Pile",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    104.01686374616806,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "A1_Pile_4": {
+   "type": "Pile",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "A1_Pile_5": {
+   "type": "Pile",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "A1_Pile_6": {
+   "type": "Pile",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "A1_PileCap": {
+   "type": "PileCap",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "A1_Abutment": {
+   "type": "Abutment",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P1_Pile_1": {
+   "type": "Pile",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P1_Pile_2": {
+   "type": "Pile",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P1_Pile_3": {
+   "type": "Pile",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P1_Pile_4": {
+   "type": "Pile",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P1_Pile_5": {
+   "type": "Pile",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P1_Pile_6": {
+   "type": "Pile",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    115.36485594478478,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "P1_PileCap": {
+   "type": "PileCap",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P1_Pier": {
+   "type": "Pier",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    84.04445432578245,
+    0.0,
+    0.0
+   ]
+  },
+  "P1_PierCap": {
+   "type": "PierCap",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P2_Pile_1": {
+   "type": "Pile",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    -89.42210227551072,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "P2_Pile_2": {
+   "type": "Pile",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P2_Pile_3": {
+   "type": "Pile",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    -80.66131582405283,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "P2_Pile_4": {
+   "type": "Pile",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P2_Pile_5": {
+   "type": "Pile",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P2_Pile_6": {
+   "type": "Pile",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P2_PileCap": {
+   "type": "PileCap",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P2_Pier": {
+   "type": "Pier",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P2_PierCap": {
+   "type": "PierCap",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    0.0,
+    -45.36707108900177
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "P4_Pile_1": {
+   "type": "Pile",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P4_Pile_2": {
+   "type": "Pile",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P4_Pile_3": {
+   "type": "Pile",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P4_Pile_4": {
+   "type": "Pile",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P4_Pile_5": {
+   "type": "Pile",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P4_Pile_6": {
+   "type": "Pile",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    -105.49464031257857,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "P4_PileCap": {
+   "type": "PileCap",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    115.20509878640384,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "P4_Pier": {
+   "type": "Pier",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "r_deg": [
+    -1.0877997042906826,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "P4_PierCap": {
+   "type": "PierCap",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P5_Pile_1": {
+   "type": "Pile",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P5_Pile_2": {
+   "type": "Pile",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P5_Pile_3": {
+   "type": "Pile",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P5_Pile_4": {
+   "type": "Pile",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P5_Pile_5": {
+   "type": "Pile",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P5_Pile_6": {
+   "type": "Pile",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P5_PileCap": {
+   "type": "PileCap",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    67.72267087036114,
+    0.0,
+    0.0
+   ]
+  },
+  "P5_Pier": {
+   "type": "Pier",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P5_PierCap": {
+   "type": "PierCap",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    0.0,
+    -45.89747215018397
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "P6_Pile_1": {
+   "type": "Pile",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P6_Pile_2": {
+   "type": "Pile",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P6_Pile_3": {
+   "type": "Pile",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    -87.01390483913521,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "P6_Pile_4": {
+   "type": "Pile",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P6_Pile_5": {
+   "type": "Pile",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    -95.63522891063204,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "P6_Pile_6": {
+   "type": "Pile",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    82.98779620966354,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "P6_PileCap": {
+   "type": "PileCap",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P6_Pier": {
+   "type": "Pier",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P6_PierCap": {
+   "type": "PierCap",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    109.8174307238232,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "P7_Pile_1": {
+   "type": "Pile",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P7_Pile_2": {
+   "type": "Pile",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    103.48129331704293,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "P7_Pile_3": {
+   "type": "Pile",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    79.58523707915452,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "P7_Pile_4": {
+   "type": "Pile",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    87.89008020969247,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "P7_Pile_5": {
+   "type": "Pile",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P7_Pile_6": {
+   "type": "Pile",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    -81.90864849245762,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "P7_PileCap": {
+   "type": "PileCap",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P7_Pier": {
+   "type": "Pier",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    -109.98044073881303,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "P7_PierCap": {
+   "type": "PierCap",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P8_Pile_1": {
+   "type": "Pile",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P8_Pile_2": {
+   "type": "Pile",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P8_Pile_3": {
+   "type": "Pile",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    95.39759624250735,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "P8_Pile_4": {
+   "type": "Pile",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P8_Pile_5": {
+   "type": "Pile",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P8_Pile_6": {
+   "type": "Pile",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P8_PileCap": {
+   "type": "PileCap",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P8_Pier": {
+   "type": "Pier",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P8_PierCap": {
+   "type": "PierCap",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    0.0,
+    -48.84908956444066
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "P9_Pile_1": {
+   "type": "Pile",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P9_Pile_2": {
+   "type": "Pile",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P9_Pile_3": {
+   "type": "Pile",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P9_Pile_4": {
+   "type": "Pile",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    119.19649333430299,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "P9_Pile_5": {
+   "type": "Pile",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P9_Pile_6": {
+   "type": "Pile",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P9_PileCap": {
+   "type": "PileCap",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P9_Pier": {
+   "type": "Pier",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P9_PierCap": {
+   "type": "PierCap",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P10_Pile_1": {
+   "type": "Pile",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P10_Pile_2": {
+   "type": "Pile",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P10_Pile_3": {
+   "type": "Pile",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    114.52645802148606,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "P10_Pile_4": {
+   "type": "Pile",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P10_Pile_5": {
+   "type": "Pile",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P10_Pile_6": {
+   "type": "Pile",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P10_PileCap": {
+   "type": "PileCap",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P10_Pier": {
+   "type": "Pier",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    89.38712041759777,
+    0.0,
+    0.0
+   ]
+  },
+  "P10_PierCap": {
+   "type": "PierCap",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    -116.57435247743278,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "P12_Pile_1": {
+   "type": "Pile",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    -104.52332455927785,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "P12_Pile_2": {
+   "type": "Pile",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P12_Pile_3": {
+   "type": "Pile",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    87.18135426727981,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "P12_Pile_4": {
+   "type": "Pile",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "P12_Pile_5": {
+   "type": "Pile",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    -94.55533881139607,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "P12_Pile_6": {
+   "type": "Pile",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    87.51099479703662,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "P12_PileCap": {
+   "type": "PileCap",
+   "scenario": "PARTIAL",
+   "completion": 0.5173222752623038,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.5173222752623028
+  },
+  "P12_Pier": {
+   "type": "Pier",
+   "scenario": "PARTIAL",
+   "completion": 0.7188080198450796,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.7188080198450792
+  },
+  "P12_PierCap": {
+   "type": "PierCap",
+   "scenario": "PARTIAL",
+   "completion": 0.2666060208207354,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.32849781541615114
+  },
+  "P13_Pile_1": {
+   "type": "Pile",
+   "scenario": "PARTIAL",
+   "completion": 0.7106019583330365,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.7106019583330387
+  },
+  "P13_Pile_2": {
+   "type": "Pile",
+   "scenario": "PARTIAL",
+   "completion": 0.5417484976624498,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.541748497662453
+  },
+  "P13_Pile_3": {
+   "type": "Pile",
+   "scenario": "PARTIAL",
+   "completion": 0.5816953005145813,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.5816953005145864
+  },
+  "P13_Pile_4": {
+   "type": "Pile",
+   "scenario": "PARTIAL",
+   "completion": 0.3908402632242933,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.3908402632242935
+  },
+  "P13_Pile_5": {
+   "type": "Pile",
+   "scenario": "PARTIAL",
+   "completion": 0.660262629303231,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.6602626293032325
+  },
+  "P13_Pile_6": {
+   "type": "Pile",
+   "scenario": "PARTIAL",
+   "completion": 0.5780050088275074,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.5780050088275124
+  },
+  "P13_PileCap": {
+   "type": "PileCap",
+   "scenario": "PARTIAL",
+   "completion": 0.38455661056641455,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.3845566105664145
+  },
+  "P13_Pier": {
+   "type": "Pier",
+   "scenario": "PARTIAL",
+   "completion": 0.48979472822154946,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.48979472822155257
+  },
+  "P13_PierCap": {
+   "type": "PierCap",
+   "scenario": "PARTIAL",
+   "completion": 0.6180928949855697,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.6517906714082753
+  },
+  "P14_Pile_1": {
+   "type": "Pile",
+   "scenario": "PARTIAL",
+   "completion": 0.6853030517084686,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.6853030517084734
+  },
+  "P14_Pile_2": {
+   "type": "Pile",
+   "scenario": "PARTIAL",
+   "completion": 0.5839794492923468,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.5839794492923494
+  },
+  "P14_Pile_3": {
+   "type": "Pile",
+   "scenario": "PARTIAL",
+   "completion": 0.4564531356761532,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.4564531356761565
+  },
+  "P14_Pile_4": {
+   "type": "Pile",
+   "scenario": "PARTIAL",
+   "completion": 0.5981383174647871,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.5981383174647898
+  },
+  "P14_Pile_5": {
+   "type": "Pile",
+   "scenario": "PARTIAL",
+   "completion": 0.6023343848763358,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.6023343848763303
+  },
+  "P14_Pile_6": {
+   "type": "Pile",
+   "scenario": "PARTIAL",
+   "completion": 0.7322641331279816,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.7322641331279813
+  },
+  "P14_PileCap": {
+   "type": "PileCap",
+   "scenario": "PARTIAL",
+   "completion": 0.5382261093118293,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.5382261093118293
+  },
+  "P14_Pier": {
+   "type": "Pier",
+   "scenario": "PARTIAL",
+   "completion": 0.4387499417787818,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.4387499417787799
+  },
+  "P14_PierCap": {
+   "type": "PierCap",
+   "scenario": "PARTIAL",
+   "completion": 0.3195556458848753,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.37936000938801057
+  },
+  "P15_Pile_1": {
+   "type": "Pile",
+   "scenario": "PARTIAL",
+   "completion": 0.4084172023864393,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.40841720238644047
+  },
+  "P15_Pile_2": {
+   "type": "Pile",
+   "scenario": "PARTIAL",
+   "completion": 0.6383013191538478,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.6383013191538517
+  },
+  "P15_Pile_3": {
+   "type": "Pile",
+   "scenario": "PARTIAL",
+   "completion": 0.4412310474502395,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.44123104745024094
+  },
+  "P15_Pile_4": {
+   "type": "Pile",
+   "scenario": "PARTIAL",
+   "completion": 0.42276194856562616,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.42276194856562604
+  },
+  "P15_Pile_5": {
+   "type": "Pile",
+   "scenario": "PARTIAL",
+   "completion": 0.35890064888272,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.3589006488827228
+  },
+  "P15_Pile_6": {
+   "type": "Pile",
+   "scenario": "PARTIAL",
+   "completion": 0.4974697658108788,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.4974697658108769
+  },
+  "P15_PileCap": {
+   "type": "PileCap",
+   "scenario": "PARTIAL",
+   "completion": 0.5556753080811139,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.5556753080811141
+  },
+  "P15_Pier": {
+   "type": "Pier",
+   "scenario": "PARTIAL",
+   "completion": 0.700454553182548,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.700454553182549
+  },
+  "P15_PierCap": {
+   "type": "PierCap",
+   "scenario": "NOT_STARTED",
+   "completion": 0.0,
+   "expected_status": "NOT_OBSERVED",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-01_G1": {
+   "type": "I-Girder",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-01_G1_A1_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    82.54647838550014,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-01_G1_A1_Bearing": {
+   "type": "Bearing",
+   "scenario": "MISSING",
+   "completion": 0.0,
+   "expected_status": "NOT_OBSERVED",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-01_G1_P1_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-01_G1_P1_Bearing": {
+   "type": "Bearing",
+   "scenario": "MISSING",
+   "completion": 0.0,
+   "expected_status": "NOT_OBSERVED",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-01_G2": {
+   "type": "I-Girder",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-01_G2_A1_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-01_G2_A1_Bearing": {
+   "type": "Bearing",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    89.30959936284222,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-01_G2_P1_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-01_G2_P1_Bearing": {
+   "type": "Bearing",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    -99.12306161764367,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-01_G3": {
+   "type": "I-Girder",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    113.50389547660816,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-01_G3_A1_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-01_G3_A1_Bearing": {
+   "type": "Bearing",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    92.6817326206605,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-01_G3_P1_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-01_G3_P1_Bearing": {
+   "type": "Bearing",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    -117.15659177402006,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-01_G4": {
+   "type": "I-Girder",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-01_G4_A1_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    84.54923606111589,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-01_G4_A1_Bearing": {
+   "type": "Bearing",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    86.01584256975654,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-01_G4_P1_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-01_G4_P1_Bearing": {
+   "type": "Bearing",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-01_Deck": {
+   "type": "Deck",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    110.78016775423885,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-01_Pavement": {
+   "type": "Pavement",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-01_Barrier_-1": {
+   "type": "Barrier",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-01_Edge_-1": {
+   "type": "EdgeLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-01_Barrier_1": {
+   "type": "Barrier",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-01_Edge_1": {
+   "type": "EdgeLine",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    134.46174423908278,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-01_Mark_1_0": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-01_Mark_1_1": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-01_Mark_1_2": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-01_Mark_1_3": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-01_Mark_1_4": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-01_Mark_2_0": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-01_Mark_2_1": {
+   "type": "LaneLine",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    -135.04049923764228,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-01_Mark_2_2": {
+   "type": "LaneLine",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    131.45951695009003,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-01_Mark_2_3": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-01_Mark_2_4": {
+   "type": "LaneLine",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    -110.06642830699202,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-01_Mark_3_0": {
+   "type": "LaneLine",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    -133.23957494992203,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-01_Mark_3_1": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-01_Mark_3_2": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-01_Mark_3_3": {
+   "type": "LaneLine",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    115.58494616716483,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-01_Mark_3_4": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-02_G1": {
+   "type": "I-Girder",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-02_G1_P1_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-02_G1_P1_Bearing": {
+   "type": "Bearing",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-02_G1_P2_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-02_G1_P2_Bearing": {
+   "type": "Bearing",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-02_G2": {
+   "type": "I-Girder",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-02_G2_P1_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-02_G2_P1_Bearing": {
+   "type": "Bearing",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    84.30660873813142,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-02_G2_P2_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-02_G2_P2_Bearing": {
+   "type": "Bearing",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-02_G3": {
+   "type": "I-Girder",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-02_G3_P1_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    70.8227605955476,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-02_G3_P1_Bearing": {
+   "type": "Bearing",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-02_G3_P2_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-02_G3_P2_Bearing": {
+   "type": "Bearing",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-02_G4": {
+   "type": "I-Girder",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-02_G4_P1_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    83.8395599571558,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-02_G4_P1_Bearing": {
+   "type": "Bearing",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    104.08308434528516,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-02_G4_P2_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-02_G4_P2_Bearing": {
+   "type": "Bearing",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-02_Deck": {
+   "type": "Deck",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-02_Pavement": {
+   "type": "Pavement",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-02_Barrier_-1": {
+   "type": "Barrier",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    107.43131760232583,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-02_Edge_-1": {
+   "type": "EdgeLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-02_Barrier_1": {
+   "type": "Barrier",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-02_Edge_1": {
+   "type": "EdgeLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-02_Mark_1_0": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-02_Mark_1_1": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-02_Mark_1_2": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-02_Mark_1_3": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-02_Mark_1_4": {
+   "type": "LaneLine",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    123.57288582946244,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-02_Mark_2_0": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-02_Mark_2_1": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-02_Mark_2_2": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-02_Mark_2_3": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-02_Mark_2_4": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-02_Mark_3_0": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-02_Mark_3_1": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-02_Mark_3_2": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-02_Mark_3_3": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-02_Mark_3_4": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-03_G1": {
+   "type": "I-Girder",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    -79.88590835109495,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-03_G1_P2_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    68.89086171033495,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-03_G1_P2_Bearing": {
+   "type": "Bearing",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-03_G1_P4_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-03_G1_P4_Bearing": {
+   "type": "Bearing",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    -76.30497764420112,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-03_G2": {
+   "type": "I-Girder",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    0.0,
+    -68.39685255027703
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-03_G2_P2_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-03_G2_P2_Bearing": {
+   "type": "Bearing",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-03_G2_P4_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-03_G2_P4_Bearing": {
+   "type": "Bearing",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-03_G3": {
+   "type": "I-Girder",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    118.12931314054376,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-03_G3_P2_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-03_G3_P2_Bearing": {
+   "type": "Bearing",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-03_G3_P4_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    -81.72183703656678,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-03_G3_P4_Bearing": {
+   "type": "Bearing",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    116.83499794137997,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-03_G4": {
+   "type": "I-Girder",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-03_G4_P2_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-03_G4_P2_Bearing": {
+   "type": "Bearing",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-03_G4_P4_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    -82.21404112420161,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-03_G4_P4_Bearing": {
+   "type": "Bearing",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-03_Deck": {
+   "type": "Deck",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    94.72738163628867,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-03_Pavement": {
+   "type": "Pavement",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-03_Barrier_-1": {
+   "type": "Barrier",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    -85.86174277319982,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-03_Edge_-1": {
+   "type": "EdgeLine",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    114.211123194165,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-03_Barrier_1": {
+   "type": "Barrier",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-03_Edge_1": {
+   "type": "EdgeLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-03_Mark_1_0": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-03_Mark_1_1": {
+   "type": "LaneLine",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    127.98530753690723,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-03_Mark_1_2": {
+   "type": "LaneLine",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    -110.92560378327785,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-03_Mark_1_3": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-03_Mark_1_4": {
+   "type": "LaneLine",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    131.6945760920882,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-03_Mark_2_0": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-03_Mark_2_1": {
+   "type": "LaneLine",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    115.54617984933678,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-03_Mark_2_2": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-03_Mark_2_3": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-03_Mark_2_4": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-03_Mark_3_0": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-03_Mark_3_1": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-03_Mark_3_2": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-03_Mark_3_3": {
+   "type": "LaneLine",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    -143.0644593863172,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-03_Mark_3_4": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-04_G1": {
+   "type": "I-Girder",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    0.0,
+    -67.67759055390538
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-04_G1_P4_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    -108.20089002478677,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-04_G1_P4_Bearing": {
+   "type": "Bearing",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    -99.27873458677554,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-04_G1_P5_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    61.542574636707876,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-04_G1_P5_Bearing": {
+   "type": "Bearing",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    -99.8846879363805,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-04_G2": {
+   "type": "I-Girder",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-04_G2_P4_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-04_G2_P4_Bearing": {
+   "type": "Bearing",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-04_G2_P5_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    97.53447670861252,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-04_G2_P5_Bearing": {
+   "type": "Bearing",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-04_G3": {
+   "type": "I-Girder",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-04_G3_P4_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-04_G3_P4_Bearing": {
+   "type": "Bearing",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    104.2154919860389,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-04_G3_P5_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-04_G3_P5_Bearing": {
+   "type": "Bearing",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-04_G4": {
+   "type": "I-Girder",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-04_G4_P4_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    61.10912181603523,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-04_G4_P4_Bearing": {
+   "type": "Bearing",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    108.1517559816999,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-04_G4_P5_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-04_G4_P5_Bearing": {
+   "type": "Bearing",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    -85.96503543250711,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-04_Deck": {
+   "type": "Deck",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-04_Pavement": {
+   "type": "Pavement",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-04_Barrier_-1": {
+   "type": "Barrier",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-04_Edge_-1": {
+   "type": "EdgeLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-04_Barrier_1": {
+   "type": "Barrier",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    88.26398369412433,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-04_Edge_1": {
+   "type": "EdgeLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-04_Mark_1_0": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-04_Mark_1_1": {
+   "type": "LaneLine",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    144.91435835096715,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-04_Mark_1_2": {
+   "type": "LaneLine",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    -122.4261674032433,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-04_Mark_1_3": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-04_Mark_1_4": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-04_Mark_2_0": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-04_Mark_2_1": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-04_Mark_2_2": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-04_Mark_2_3": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-04_Mark_2_4": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-04_Mark_3_0": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-04_Mark_3_1": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-04_Mark_3_2": {
+   "type": "LaneLine",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    123.34551033312952,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-04_Mark_3_3": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-04_Mark_3_4": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-05_G1": {
+   "type": "I-Girder",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    108.81708647571281,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-05_G1_P5_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    81.75549962552606,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-05_G1_P5_Bearing": {
+   "type": "Bearing",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-05_G1_P6_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    77.0763615129203,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-05_G1_P6_Bearing": {
+   "type": "Bearing",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-05_G2": {
+   "type": "I-Girder",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-05_G2_P5_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-05_G2_P5_Bearing": {
+   "type": "Bearing",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-05_G2_P6_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-05_G2_P6_Bearing": {
+   "type": "Bearing",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-05_G3": {
+   "type": "I-Girder",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-05_G3_P5_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-05_G3_P5_Bearing": {
+   "type": "Bearing",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    95.96933188415522,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-05_G3_P6_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-05_G3_P6_Bearing": {
+   "type": "Bearing",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-05_G4": {
+   "type": "I-Girder",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-05_G4_P5_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-05_G4_P5_Bearing": {
+   "type": "Bearing",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-05_G4_P6_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-05_G4_P6_Bearing": {
+   "type": "Bearing",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    -87.77587970388174,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-05_Deck": {
+   "type": "Deck",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-05_Pavement": {
+   "type": "Pavement",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    -84.40759463710086,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-05_Barrier_-1": {
+   "type": "Barrier",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    -117.09216163049227,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-05_Edge_-1": {
+   "type": "EdgeLine",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    145.15054479130157,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-05_Barrier_1": {
+   "type": "Barrier",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-05_Edge_1": {
+   "type": "EdgeLine",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    -111.63787841142879,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-05_Mark_1_0": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-05_Mark_1_1": {
+   "type": "LaneLine",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    146.83881889949802,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-05_Mark_1_2": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-05_Mark_1_3": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-05_Mark_1_4": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-05_Mark_2_0": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-05_Mark_2_1": {
+   "type": "LaneLine",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    136.1034936224041,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-05_Mark_2_2": {
+   "type": "LaneLine",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    -124.65341954226145,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-05_Mark_2_3": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-05_Mark_2_4": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-05_Mark_3_0": {
+   "type": "LaneLine",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    -138.92455208581544,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-05_Mark_3_1": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-05_Mark_3_2": {
+   "type": "LaneLine",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    114.42353643984441,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-05_Mark_3_3": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-05_Mark_3_4": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-06_G1": {
+   "type": "I-Girder",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    -79.27930867034705,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-06_G1_P6_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    67.62790451262472,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-06_G1_P6_Bearing": {
+   "type": "Bearing",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    89.26684100927571,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-06_G1_P7_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-06_G1_P7_Bearing": {
+   "type": "Bearing",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-06_G2": {
+   "type": "I-Girder",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-06_G2_P6_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-06_G2_P6_Bearing": {
+   "type": "Bearing",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-06_G2_P7_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-06_G2_P7_Bearing": {
+   "type": "Bearing",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-06_G3": {
+   "type": "I-Girder",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    0.0,
+    -58.871311734787085
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-06_G3_P6_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    72.04066672660163,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-06_G3_P6_Bearing": {
+   "type": "Bearing",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    99.9093378040325,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-06_G3_P7_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    79.9035977168726,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-06_G3_P7_Bearing": {
+   "type": "Bearing",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-06_G4": {
+   "type": "I-Girder",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-06_G4_P6_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    -101.30874753603744,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-06_G4_P6_Bearing": {
+   "type": "Bearing",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-06_G4_P7_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    71.90820203243501,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-06_G4_P7_Bearing": {
+   "type": "Bearing",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-06_Deck": {
+   "type": "Deck",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-06_Pavement": {
+   "type": "Pavement",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-06_Barrier_-1": {
+   "type": "Barrier",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-06_Edge_-1": {
+   "type": "EdgeLine",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    -118.70514106787849,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-06_Barrier_1": {
+   "type": "Barrier",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-06_Edge_1": {
+   "type": "EdgeLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-06_Mark_1_0": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-06_Mark_1_1": {
+   "type": "LaneLine",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    110.16030418933357,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-06_Mark_1_2": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-06_Mark_1_3": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-06_Mark_1_4": {
+   "type": "LaneLine",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    113.66884023296791,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-06_Mark_2_0": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-06_Mark_2_1": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-06_Mark_2_2": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-06_Mark_2_3": {
+   "type": "LaneLine",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    -110.7134713590795,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-06_Mark_2_4": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-06_Mark_3_0": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-06_Mark_3_1": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-06_Mark_3_2": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-06_Mark_3_3": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-06_Mark_3_4": {
+   "type": "LaneLine",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    112.03841930299545,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-07_G1": {
+   "type": "I-Girder",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-07_G1_P7_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-07_G1_P7_Bearing": {
+   "type": "Bearing",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    119.56447489468226,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-07_G1_P8_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-07_G1_P8_Bearing": {
+   "type": "Bearing",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    -110.85676897463227,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-07_G2": {
+   "type": "I-Girder",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    0.0,
+    -45.75136446902947
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-07_G2_P7_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    64.40591204464212,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-07_G2_P7_Bearing": {
+   "type": "Bearing",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    -89.44885318853346,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-07_G2_P8_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-07_G2_P8_Bearing": {
+   "type": "Bearing",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    92.66181304192247,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-07_G3": {
+   "type": "I-Girder",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-07_G3_P7_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    64.93823452746055,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-07_G3_P7_Bearing": {
+   "type": "Bearing",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-07_G3_P8_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-07_G3_P8_Bearing": {
+   "type": "Bearing",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    -101.3597096319625,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-07_G4": {
+   "type": "I-Girder",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    -117.97042763351135,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-07_G4_P7_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    60.6344404900932,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-07_G4_P7_Bearing": {
+   "type": "Bearing",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-07_G4_P8_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    89.51206984354785,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-07_G4_P8_Bearing": {
+   "type": "Bearing",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-07_Deck": {
+   "type": "Deck",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-07_Pavement": {
+   "type": "Pavement",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    -80.89759882007908,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-07_Barrier_-1": {
+   "type": "Barrier",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-07_Edge_-1": {
+   "type": "EdgeLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-07_Barrier_1": {
+   "type": "Barrier",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-07_Edge_1": {
+   "type": "EdgeLine",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    -111.25134051606578,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-07_Mark_1_0": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-07_Mark_1_1": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-07_Mark_1_2": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-07_Mark_1_3": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-07_Mark_1_4": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-07_Mark_2_0": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-07_Mark_2_1": {
+   "type": "LaneLine",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    145.58625686701586,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-07_Mark_2_2": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-07_Mark_2_3": {
+   "type": "LaneLine",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    -141.22324550106336,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-07_Mark_2_4": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-07_Mark_3_0": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-07_Mark_3_1": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-07_Mark_3_2": {
+   "type": "LaneLine",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    -125.17856318907717,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-07_Mark_3_3": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-07_Mark_3_4": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-08_G1": {
+   "type": "I-Girder",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    89.32796030228069,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-08_G1_P8_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    103.75561421688741,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-08_G1_P8_Bearing": {
+   "type": "Bearing",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-08_G1_P9_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-08_G1_P9_Bearing": {
+   "type": "Bearing",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-08_G2": {
+   "type": "I-Girder",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    0.0,
+    -63.72051949167637
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-08_G2_P8_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-08_G2_P8_Bearing": {
+   "type": "Bearing",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-08_G2_P9_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    63.65765035005337,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-08_G2_P9_Bearing": {
+   "type": "Bearing",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-08_G3": {
+   "type": "I-Girder",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-08_G3_P8_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    -103.49171319651192,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-08_G3_P8_Bearing": {
+   "type": "Bearing",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-08_G3_P9_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-08_G3_P9_Bearing": {
+   "type": "Bearing",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-08_G4": {
+   "type": "I-Girder",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    -100.70546932842477,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-08_G4_P8_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-08_G4_P8_Bearing": {
+   "type": "Bearing",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-08_G4_P9_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-08_G4_P9_Bearing": {
+   "type": "Bearing",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-08_Deck": {
+   "type": "Deck",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-08_Pavement": {
+   "type": "Pavement",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    111.89139862071107,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-08_Barrier_-1": {
+   "type": "Barrier",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-08_Edge_-1": {
+   "type": "EdgeLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-08_Barrier_1": {
+   "type": "Barrier",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-08_Edge_1": {
+   "type": "EdgeLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-08_Mark_1_0": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-08_Mark_1_1": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-08_Mark_1_2": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-08_Mark_1_3": {
+   "type": "LaneLine",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    125.94210026806164,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-08_Mark_1_4": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-08_Mark_2_0": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-08_Mark_2_1": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-08_Mark_2_2": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-08_Mark_2_3": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-08_Mark_2_4": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-08_Mark_3_0": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-08_Mark_3_1": {
+   "type": "LaneLine",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    -130.18123960771948,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-08_Mark_3_2": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-08_Mark_3_3": {
+   "type": "LaneLine",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    -123.36520162006182,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-08_Mark_3_4": {
+   "type": "LaneLine",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-09_G1": {
+   "type": "I-Girder",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    82.66535371463335,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-09_G1_P9_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-09_G1_P9_Bearing": {
+   "type": "Bearing",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-09_G1_P10_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-09_G1_P10_Bearing": {
+   "type": "Bearing",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-09_G2": {
+   "type": "I-Girder",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-09_G2_P9_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    -117.11718747460768,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-09_G2_P9_Bearing": {
+   "type": "Bearing",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-09_G2_P10_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    86.30132391793857,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-09_G2_P10_Bearing": {
+   "type": "Bearing",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    87.1740723409579,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-09_G3": {
+   "type": "I-Girder",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-09_G3_P9_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    84.26908807520248,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-09_G3_P9_Bearing": {
+   "type": "Bearing",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    -115.96471095833635,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-09_G3_P10_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-09_G3_P10_Bearing": {
+   "type": "Bearing",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-09_G4": {
+   "type": "I-Girder",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-09_G4_P9_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-09_G4_P9_Bearing": {
+   "type": "Bearing",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-09_G4_P10_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    -88.67084782844748,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-09_G4_P10_Bearing": {
+   "type": "Bearing",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-09_Deck": {
+   "type": "Deck",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-09_Pavement": {
+   "type": "Pavement",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    -77.25480103636203,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-09_Barrier_-1": {
+   "type": "Barrier",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    101.78457781860173,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-09_Edge_-1": {
+   "type": "EdgeLine",
+   "scenario": "DEVIATION",
+   "completion": 1.0,
+   "expected_status": "DEVIATION",
+   "t_mm": [
+    0.0,
+    126.32626672924052,
+    0.0
+   ],
+   "r_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "d_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "SPAN-09_Barrier_1": {
+   "type": "Barrier",
+   "scenario": "AS_DESIGNED",
+   "completion": 1.0,
+   "expected_status": "COMPLETED_OK",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-09_Edge_1": {
+   "type": "EdgeLine",
+   "scenario": "PARTIAL",
+   "completion": 0.4288395180136328,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.42872128582817787
+  },
+  "SPAN-09_Mark_1_0": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.7341049877958525,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.7339679377011654
+  },
+  "SPAN-09_Mark_1_1": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.34236633215778334,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.3424287240696031
+  },
+  "SPAN-09_Mark_1_2": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.6905363238355218,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.6902863682255316
+  },
+  "SPAN-09_Mark_1_3": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.6187448409921722,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.6185297524806515
+  },
+  "SPAN-09_Mark_1_4": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.6738602128530528,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.6735086306215626
+  },
+  "SPAN-09_Mark_2_0": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.7392914015741748,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.7391538931655534
+  },
+  "SPAN-09_Mark_2_1": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.6791444989181161,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.6789695949825924
+  },
+  "SPAN-09_Mark_2_2": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.724803663852246,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.7245220580750338
+  },
+  "SPAN-09_Mark_2_3": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.35697202704282227,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.3571208655559139
+  },
+  "SPAN-09_Mark_2_4": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.6584222022096317,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.6581048543251365
+  },
+  "SPAN-09_Mark_3_0": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.5456222095190533,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.5455540623364715
+  },
+  "SPAN-09_Mark_3_1": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.5446553741718987,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.5445730177859374
+  },
+  "SPAN-09_Mark_3_2": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.7047728007880681,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.7045147093442311
+  },
+  "SPAN-09_Mark_3_3": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.7376847256685106,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.73731171839102
+  },
+  "SPAN-09_Mark_3_4": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.6174267738425873,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.6171772453694314
+  },
+  "SPAN-10_G1": {
+   "type": "I-Girder",
+   "scenario": "PARTIAL",
+   "completion": 0.7401149366205284,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.7397367284614609
+  },
+  "SPAN-10_G1_P10_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "PARTIAL",
+   "completion": 0.5053817360558304,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.5053817360558304
+  },
+  "SPAN-10_G1_P10_Bearing": {
+   "type": "Bearing",
+   "scenario": "PARTIAL",
+   "completion": 0.5754994538672817,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.5754994538672786
+  },
+  "SPAN-10_G1_P12_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "PARTIAL",
+   "completion": 0.47385365575043836,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.4738536557504318
+  },
+  "SPAN-10_G1_P12_Bearing": {
+   "type": "Bearing",
+   "scenario": "PARTIAL",
+   "completion": 0.3158291919829964,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.31582919198298887
+  },
+  "SPAN-10_G2": {
+   "type": "I-Girder",
+   "scenario": "PARTIAL",
+   "completion": 0.4061029419094809,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.40636219592259504
+  },
+  "SPAN-10_G2_P10_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "PARTIAL",
+   "completion": 0.4627195633076965,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.4627195633076982
+  },
+  "SPAN-10_G2_P10_Bearing": {
+   "type": "Bearing",
+   "scenario": "PARTIAL",
+   "completion": 0.3708855035928681,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.37088550359286576
+  },
+  "SPAN-10_G2_P12_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "PARTIAL",
+   "completion": 0.47617807875799906,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.4761780787579941
+  },
+  "SPAN-10_G2_P12_Bearing": {
+   "type": "Bearing",
+   "scenario": "PARTIAL",
+   "completion": 0.3926189068558555,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.3926189068558534
+  },
+  "SPAN-10_G3": {
+   "type": "I-Girder",
+   "scenario": "PARTIAL",
+   "completion": 0.32168294640258605,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.322102939687518
+  },
+  "SPAN-10_G3_P10_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "PARTIAL",
+   "completion": 0.340388955863037,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.34038895586303786
+  },
+  "SPAN-10_G3_P10_Bearing": {
+   "type": "Bearing",
+   "scenario": "PARTIAL",
+   "completion": 0.7390812109753438,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.7390812109753473
+  },
+  "SPAN-10_G3_P12_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "PARTIAL",
+   "completion": 0.3348462383672,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.3348462383671972
+  },
+  "SPAN-10_G3_P12_Bearing": {
+   "type": "Bearing",
+   "scenario": "PARTIAL",
+   "completion": 0.39841690176823097,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.3984169017682357
+  },
+  "SPAN-10_G4": {
+   "type": "I-Girder",
+   "scenario": "PARTIAL",
+   "completion": 0.3687918058032242,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.3691208246419913
+  },
+  "SPAN-10_G4_P10_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "PARTIAL",
+   "completion": 0.6509414297425299,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.6509414297425402
+  },
+  "SPAN-10_G4_P10_Bearing": {
+   "type": "Bearing",
+   "scenario": "PARTIAL",
+   "completion": 0.5320900543296163,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.5320900543296231
+  },
+  "SPAN-10_G4_P12_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "PARTIAL",
+   "completion": 0.5007328018141025,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.5007328018141017
+  },
+  "SPAN-10_G4_P12_Bearing": {
+   "type": "Bearing",
+   "scenario": "PARTIAL",
+   "completion": 0.7212796192380801,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.7212796192380883
+  },
+  "SPAN-10_Deck": {
+   "type": "Deck",
+   "scenario": "PARTIAL",
+   "completion": 0.3852848756574185,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.3878059084915514
+  },
+  "SPAN-10_Pavement": {
+   "type": "Pavement",
+   "scenario": "PARTIAL",
+   "completion": 0.5562668917020135,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.5558563716166809
+  },
+  "SPAN-10_Barrier_-1": {
+   "type": "Barrier",
+   "scenario": "PARTIAL",
+   "completion": 0.6888660894564468,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.6888615731367262
+  },
+  "SPAN-10_Edge_-1": {
+   "type": "EdgeLine",
+   "scenario": "PARTIAL",
+   "completion": 0.4565221453292372,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.4565553490904665
+  },
+  "SPAN-10_Barrier_1": {
+   "type": "Barrier",
+   "scenario": "PARTIAL",
+   "completion": 0.7271651273382992,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.7269793981526029
+  },
+  "SPAN-10_Edge_1": {
+   "type": "EdgeLine",
+   "scenario": "PARTIAL",
+   "completion": 0.34071244055309896,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.3407605763409477
+  },
+  "SPAN-10_Mark_1_0": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.4014798751561365,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.4016680310625521
+  },
+  "SPAN-10_Mark_1_1": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.49701693894320365,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.49702870455412673
+  },
+  "SPAN-10_Mark_1_2": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.7259516720836884,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.725562143321013
+  },
+  "SPAN-10_Mark_1_3": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.4701787890543281,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.4702394200680369
+  },
+  "SPAN-10_Mark_1_4": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.6470886626505357,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.6468479461494165
+  },
+  "SPAN-10_Mark_2_0": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.5432879786919984,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.5432145114768397
+  },
+  "SPAN-10_Mark_2_1": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.38204239852169014,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.3822639466939394
+  },
+  "SPAN-10_Mark_2_2": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.4442258167619592,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.44433035352905326
+  },
+  "SPAN-10_Mark_2_3": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.5940947864829876,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.5939363482602684
+  },
+  "SPAN-10_Mark_2_4": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.6029504339049412,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.602784027608202
+  },
+  "SPAN-10_Mark_3_0": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.49563362284049106,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.4956418860640708
+  },
+  "SPAN-10_Mark_3_1": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.40270624680101513,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.4028905211979516
+  },
+  "SPAN-10_Mark_3_2": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.6250687980790888,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.6248580507807043
+  },
+  "SPAN-10_Mark_3_3": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.37577053916922804,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.37599286872572163
+  },
+  "SPAN-10_Mark_3_4": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.7218670420858636,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.721501361339307
+  },
+  "SPAN-11_G1": {
+   "type": "I-Girder",
+   "scenario": "PARTIAL",
+   "completion": 0.5135056618202742,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.5140025279548206
+  },
+  "SPAN-11_G1_P12_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "PARTIAL",
+   "completion": 0.3482905632746384,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.3482905632746342
+  },
+  "SPAN-11_G1_P12_Bearing": {
+   "type": "Bearing",
+   "scenario": "PARTIAL",
+   "completion": 0.33007158961565947,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.3300715896156583
+  },
+  "SPAN-11_G1_P13_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "PARTIAL",
+   "completion": 0.523941466064425,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.5239414660644205
+  },
+  "SPAN-11_G1_P13_Bearing": {
+   "type": "Bearing",
+   "scenario": "PARTIAL",
+   "completion": 0.5668304840173494,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.5668304840173273
+  },
+  "SPAN-11_G2": {
+   "type": "I-Girder",
+   "scenario": "PARTIAL",
+   "completion": 0.3264930083049819,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.3271488683583998
+  },
+  "SPAN-11_G2_P12_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "PARTIAL",
+   "completion": 0.5337973191493647,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.5337973191493623
+  },
+  "SPAN-11_G2_P12_Bearing": {
+   "type": "Bearing",
+   "scenario": "PARTIAL",
+   "completion": 0.4025854975004342,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.4025854975004321
+  },
+  "SPAN-11_G2_P13_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "PARTIAL",
+   "completion": 0.5286868116502073,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.5286868116502101
+  },
+  "SPAN-11_G2_P13_Bearing": {
+   "type": "Bearing",
+   "scenario": "PARTIAL",
+   "completion": 0.5869240411030736,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.5869240411030725
+  },
+  "SPAN-11_G3": {
+   "type": "I-Girder",
+   "scenario": "PARTIAL",
+   "completion": 0.6696421970132036,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.6699960957422131
+  },
+  "SPAN-11_G3_P12_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "PARTIAL",
+   "completion": 0.4965003702024821,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.4965003702024777
+  },
+  "SPAN-11_G3_P12_Bearing": {
+   "type": "Bearing",
+   "scenario": "PARTIAL",
+   "completion": 0.3228750578768191,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.3228750578768147
+  },
+  "SPAN-11_G3_P13_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "PARTIAL",
+   "completion": 0.7476667017733313,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.7476667017733237
+  },
+  "SPAN-11_G3_P13_Bearing": {
+   "type": "Bearing",
+   "scenario": "PARTIAL",
+   "completion": 0.7416241955638551,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.7416241955638507
+  },
+  "SPAN-11_G4": {
+   "type": "I-Girder",
+   "scenario": "PARTIAL",
+   "completion": 0.5912520200402457,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.5916826783502105
+  },
+  "SPAN-11_G4_P12_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "PARTIAL",
+   "completion": 0.5188262757017653,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.5188262757017619
+  },
+  "SPAN-11_G4_P12_Bearing": {
+   "type": "Bearing",
+   "scenario": "PARTIAL",
+   "completion": 0.5110522855556958,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.5110522855557025
+  },
+  "SPAN-11_G4_P13_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "PARTIAL",
+   "completion": 0.5150759613329194,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.5150759613329239
+  },
+  "SPAN-11_G4_P13_Bearing": {
+   "type": "Bearing",
+   "scenario": "PARTIAL",
+   "completion": 0.7035399172158221,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.7035399172158143
+  },
+  "SPAN-11_Deck": {
+   "type": "Deck",
+   "scenario": "PARTIAL",
+   "completion": 0.48837311383152116,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.492676438578993
+  },
+  "SPAN-11_Pavement": {
+   "type": "Pavement",
+   "scenario": "PARTIAL",
+   "completion": 0.5837732676248587,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.5870715349109903
+  },
+  "SPAN-11_Barrier_-1": {
+   "type": "Barrier",
+   "scenario": "PARTIAL",
+   "completion": 0.46673175209647716,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.46691054469375115
+  },
+  "SPAN-11_Edge_-1": {
+   "type": "EdgeLine",
+   "scenario": "PARTIAL",
+   "completion": 0.6653640762883656,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.6654553325341765
+  },
+  "SPAN-11_Barrier_1": {
+   "type": "Barrier",
+   "scenario": "PARTIAL",
+   "completion": 0.491026748385351,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.491286795381359
+  },
+  "SPAN-11_Edge_1": {
+   "type": "EdgeLine",
+   "scenario": "PARTIAL",
+   "completion": 0.5274844899305845,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.5275930416342336
+  },
+  "SPAN-11_Mark_1_0": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.6316059488194649,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.6314578919020799
+  },
+  "SPAN-11_Mark_1_1": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.506832200385924,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.5068692590041164
+  },
+  "SPAN-11_Mark_1_2": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.3968350235652158,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.3969728138157152
+  },
+  "SPAN-11_Mark_1_3": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.6353652086997895,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.6353417292514549
+  },
+  "SPAN-11_Mark_1_4": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.3589478551953609,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.35901982613311945
+  },
+  "SPAN-11_Mark_2_0": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.38914980489705275,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.38936264858908864
+  },
+  "SPAN-11_Mark_2_1": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.5821188666538677,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.5820712422528939
+  },
+  "SPAN-11_Mark_2_2": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.636333741943735,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.6362714100864314
+  },
+  "SPAN-11_Mark_2_3": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.7026629916959887,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.7026095490905168
+  },
+  "SPAN-11_Mark_2_4": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.4226011463344723,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.42266392383715123
+  },
+  "SPAN-11_Mark_3_0": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.34955272866716586,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.34982591637024946
+  },
+  "SPAN-11_Mark_3_1": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.7304435146196783,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.7302209967851832
+  },
+  "SPAN-11_Mark_3_2": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.36933393355386623,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.3694903896099641
+  },
+  "SPAN-11_Mark_3_3": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.38884296658663065,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.3889501420145878
+  },
+  "SPAN-11_Mark_3_4": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.4310409894926383,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.4310982541013096
+  },
+  "SPAN-12_G1": {
+   "type": "I-Girder",
+   "scenario": "PARTIAL",
+   "completion": 0.5017082099057933,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.5017082849267731
+  },
+  "SPAN-12_G1_P13_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "PARTIAL",
+   "completion": 0.6972715047153413,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.697271504715335
+  },
+  "SPAN-12_G1_P13_Bearing": {
+   "type": "Bearing",
+   "scenario": "PARTIAL",
+   "completion": 0.35727428924806887,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.35727428924806764
+  },
+  "SPAN-12_G1_P14_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "PARTIAL",
+   "completion": 0.6422457102284348,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.6422457102284401
+  },
+  "SPAN-12_G1_P14_Bearing": {
+   "type": "Bearing",
+   "scenario": "PARTIAL",
+   "completion": 0.5476078613587165,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.5476078613587159
+  },
+  "SPAN-12_G2": {
+   "type": "I-Girder",
+   "scenario": "PARTIAL",
+   "completion": 0.669251657889348,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.6692506871879373
+  },
+  "SPAN-12_G2_P13_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "PARTIAL",
+   "completion": 0.6186708992291778,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.6186708992291858
+  },
+  "SPAN-12_G2_P13_Bearing": {
+   "type": "Bearing",
+   "scenario": "PARTIAL",
+   "completion": 0.6172626884358741,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.6172626884358868
+  },
+  "SPAN-12_G2_P14_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "PARTIAL",
+   "completion": 0.37883125553519714,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.37883125553520164
+  },
+  "SPAN-12_G2_P14_Bearing": {
+   "type": "Bearing",
+   "scenario": "PARTIAL",
+   "completion": 0.331469234164591,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.3314692341645875
+  },
+  "SPAN-12_G3": {
+   "type": "I-Girder",
+   "scenario": "PARTIAL",
+   "completion": 0.40833923488593554,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.40833888204642127
+  },
+  "SPAN-12_G3_P13_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "PARTIAL",
+   "completion": 0.46095718418668064,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.4609571841866884
+  },
+  "SPAN-12_G3_P13_Bearing": {
+   "type": "Bearing",
+   "scenario": "PARTIAL",
+   "completion": 0.5165053957934167,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.5165053957934174
+  },
+  "SPAN-12_G3_P14_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "PARTIAL",
+   "completion": 0.5152822167389974,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.5152822167390051
+  },
+  "SPAN-12_G3_P14_Bearing": {
+   "type": "Bearing",
+   "scenario": "PARTIAL",
+   "completion": 0.6519950378704903,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.6519950378705077
+  },
+  "SPAN-12_G4": {
+   "type": "I-Girder",
+   "scenario": "PARTIAL",
+   "completion": 0.46236504032695086,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.4623647526378819
+  },
+  "SPAN-12_G4_P13_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "PARTIAL",
+   "completion": 0.36634167906851217,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.3663416790685136
+  },
+  "SPAN-12_G4_P13_Bearing": {
+   "type": "Bearing",
+   "scenario": "PARTIAL",
+   "completion": 0.6365955580286026,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.6365955580286011
+  },
+  "SPAN-12_G4_P14_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "PARTIAL",
+   "completion": 0.42304336595699754,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.42304336595700265
+  },
+  "SPAN-12_G4_P14_Bearing": {
+   "type": "Bearing",
+   "scenario": "PARTIAL",
+   "completion": 0.6667828932984415,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.6667828932984394
+  },
+  "SPAN-12_Deck": {
+   "type": "Deck",
+   "scenario": "PARTIAL",
+   "completion": 0.5103675476002058,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.5103680427428573
+  },
+  "SPAN-12_Pavement": {
+   "type": "Pavement",
+   "scenario": "PARTIAL",
+   "completion": 0.4764267333204453,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.47642701008694943
+  },
+  "SPAN-12_Barrier_-1": {
+   "type": "Barrier",
+   "scenario": "PARTIAL",
+   "completion": 0.4363330847315224,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.4363340829767859
+  },
+  "SPAN-12_Edge_-1": {
+   "type": "EdgeLine",
+   "scenario": "PARTIAL",
+   "completion": 0.40619414425961226,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.4061987681792487
+  },
+  "SPAN-12_Barrier_1": {
+   "type": "Barrier",
+   "scenario": "PARTIAL",
+   "completion": 0.46617435981223204,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.46617277860343587
+  },
+  "SPAN-12_Edge_1": {
+   "type": "EdgeLine",
+   "scenario": "PARTIAL",
+   "completion": 0.6434230255159792,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.6434199704189552
+  },
+  "SPAN-12_Mark_1_0": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.7184966396289982,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.7185015063096227
+  },
+  "SPAN-12_Mark_1_1": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.5240693956183949,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.5240693337549994
+  },
+  "SPAN-12_Mark_1_2": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.5893495201503185,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.5893492905033746
+  },
+  "SPAN-12_Mark_1_3": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.6902279170177487,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.6902275244730177
+  },
+  "SPAN-12_Mark_1_4": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.7494739780004385,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.7494733368001464
+  },
+  "SPAN-12_Mark_2_0": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.5760825751558292,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.5760824181284244
+  },
+  "SPAN-12_Mark_2_1": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.7004012750501752,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.7004007599429409
+  },
+  "SPAN-12_Mark_2_2": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.7088742478345292,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.7088737109500389
+  },
+  "SPAN-12_Mark_2_3": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.6561535708947929,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.6561531695134301
+  },
+  "SPAN-12_Mark_2_4": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.507419141319997,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.5074191259828996
+  },
+  "SPAN-12_Mark_3_0": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.3365188799760198,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.33651930019075466
+  },
+  "SPAN-12_Mark_3_1": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.30711446465855163,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.3071124999480602
+  },
+  "SPAN-12_Mark_3_2": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.5147364723315774,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.514740284977316
+  },
+  "SPAN-12_Mark_3_3": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.5224417062204523,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.522441540090578
+  },
+  "SPAN-12_Mark_3_4": {
+   "type": "LaneLine",
+   "scenario": "PARTIAL",
+   "completion": 0.48331295117944606,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.4833130745383375
+  },
+  "SPAN-13_G1": {
+   "type": "I-Girder",
+   "scenario": "NOT_STARTED",
+   "completion": 0.0,
+   "expected_status": "NOT_OBSERVED",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-13_G1_P14_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "PARTIAL",
+   "completion": 0.5484732164869986,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.5484732164869922
+  },
+  "SPAN-13_G1_P14_Bearing": {
+   "type": "Bearing",
+   "scenario": "PARTIAL",
+   "completion": 0.44145657418345746,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.4414565741834572
+  },
+  "SPAN-13_G1_P15_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "PARTIAL",
+   "completion": 0.6764758684647157,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.6764758684647119
+  },
+  "SPAN-13_G1_P15_Bearing": {
+   "type": "Bearing",
+   "scenario": "PARTIAL",
+   "completion": 0.4807477353042167,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.4807477353042193
+  },
+  "SPAN-13_G2": {
+   "type": "I-Girder",
+   "scenario": "NOT_STARTED",
+   "completion": 0.0,
+   "expected_status": "NOT_OBSERVED",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-13_G2_P14_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "PARTIAL",
+   "completion": 0.3488956964680163,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.3488956964680181
+  },
+  "SPAN-13_G2_P14_Bearing": {
+   "type": "Bearing",
+   "scenario": "PARTIAL",
+   "completion": 0.4206382971692523,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.42063829716924794
+  },
+  "SPAN-13_G2_P15_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "PARTIAL",
+   "completion": 0.4013299497474921,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.4013299497474955
+  },
+  "SPAN-13_G2_P15_Bearing": {
+   "type": "Bearing",
+   "scenario": "PARTIAL",
+   "completion": 0.5728347291867174,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.572834729186722
+  },
+  "SPAN-13_G3": {
+   "type": "I-Girder",
+   "scenario": "NOT_STARTED",
+   "completion": 0.0,
+   "expected_status": "NOT_OBSERVED",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-13_G3_P14_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "PARTIAL",
+   "completion": 0.6568522405318307,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.6568522405318337
+  },
+  "SPAN-13_G3_P14_Bearing": {
+   "type": "Bearing",
+   "scenario": "PARTIAL",
+   "completion": 0.7224624093931769,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.7224624093931673
+  },
+  "SPAN-13_G3_P15_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "PARTIAL",
+   "completion": 0.6815265902506457,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.6815265902506445
+  },
+  "SPAN-13_G3_P15_Bearing": {
+   "type": "Bearing",
+   "scenario": "PARTIAL",
+   "completion": 0.45508839893023717,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.455088398930228
+  },
+  "SPAN-13_G4": {
+   "type": "I-Girder",
+   "scenario": "NOT_STARTED",
+   "completion": 0.0,
+   "expected_status": "NOT_OBSERVED",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-13_G4_P14_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "PARTIAL",
+   "completion": 0.7476708961293879,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.7476708961293905
+  },
+  "SPAN-13_G4_P14_Bearing": {
+   "type": "Bearing",
+   "scenario": "PARTIAL",
+   "completion": 0.5506508018466589,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.5506508018466526
+  },
+  "SPAN-13_G4_P15_Pedestal": {
+   "type": "Pedestal",
+   "scenario": "PARTIAL",
+   "completion": 0.6928104073741961,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.6928104073741879
+  },
+  "SPAN-13_G4_P15_Bearing": {
+   "type": "Bearing",
+   "scenario": "PARTIAL",
+   "completion": 0.4333348337040746,
+   "expected_status": "IN_PROGRESS",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ],
+   "build_fraction": 0.4333348337040683
+  },
+  "SPAN-13_Deck": {
+   "type": "Deck",
+   "scenario": "NOT_STARTED",
+   "completion": 0.0,
+   "expected_status": "NOT_OBSERVED",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-13_Pavement": {
+   "type": "Pavement",
+   "scenario": "NOT_STARTED",
+   "completion": 0.0,
+   "expected_status": "NOT_OBSERVED",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-13_Barrier_-1": {
+   "type": "Barrier",
+   "scenario": "NOT_STARTED",
+   "completion": 0.0,
+   "expected_status": "NOT_OBSERVED",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-13_Edge_-1": {
+   "type": "EdgeLine",
+   "scenario": "NOT_STARTED",
+   "completion": 0.0,
+   "expected_status": "NOT_OBSERVED",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-13_Barrier_1": {
+   "type": "Barrier",
+   "scenario": "NOT_STARTED",
+   "completion": 0.0,
+   "expected_status": "NOT_OBSERVED",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-13_Edge_1": {
+   "type": "EdgeLine",
+   "scenario": "NOT_STARTED",
+   "completion": 0.0,
+   "expected_status": "NOT_OBSERVED",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-13_Mark_1_0": {
+   "type": "LaneLine",
+   "scenario": "NOT_STARTED",
+   "completion": 0.0,
+   "expected_status": "NOT_OBSERVED",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-13_Mark_1_1": {
+   "type": "LaneLine",
+   "scenario": "NOT_STARTED",
+   "completion": 0.0,
+   "expected_status": "NOT_OBSERVED",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-13_Mark_1_2": {
+   "type": "LaneLine",
+   "scenario": "NOT_STARTED",
+   "completion": 0.0,
+   "expected_status": "NOT_OBSERVED",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-13_Mark_1_3": {
+   "type": "LaneLine",
+   "scenario": "NOT_STARTED",
+   "completion": 0.0,
+   "expected_status": "NOT_OBSERVED",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-13_Mark_1_4": {
+   "type": "LaneLine",
+   "scenario": "NOT_STARTED",
+   "completion": 0.0,
+   "expected_status": "NOT_OBSERVED",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-13_Mark_2_0": {
+   "type": "LaneLine",
+   "scenario": "NOT_STARTED",
+   "completion": 0.0,
+   "expected_status": "NOT_OBSERVED",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-13_Mark_2_1": {
+   "type": "LaneLine",
+   "scenario": "NOT_STARTED",
+   "completion": 0.0,
+   "expected_status": "NOT_OBSERVED",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-13_Mark_2_2": {
+   "type": "LaneLine",
+   "scenario": "NOT_STARTED",
+   "completion": 0.0,
+   "expected_status": "NOT_OBSERVED",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-13_Mark_2_3": {
+   "type": "LaneLine",
+   "scenario": "NOT_STARTED",
+   "completion": 0.0,
+   "expected_status": "NOT_OBSERVED",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-13_Mark_2_4": {
+   "type": "LaneLine",
+   "scenario": "NOT_STARTED",
+   "completion": 0.0,
+   "expected_status": "NOT_OBSERVED",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-13_Mark_3_0": {
+   "type": "LaneLine",
+   "scenario": "NOT_STARTED",
+   "completion": 0.0,
+   "expected_status": "NOT_OBSERVED",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-13_Mark_3_1": {
+   "type": "LaneLine",
+   "scenario": "NOT_STARTED",
+   "completion": 0.0,
+   "expected_status": "NOT_OBSERVED",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-13_Mark_3_2": {
+   "type": "LaneLine",
+   "scenario": "NOT_STARTED",
+   "completion": 0.0,
+   "expected_status": "NOT_OBSERVED",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-13_Mark_3_3": {
+   "type": "LaneLine",
+   "scenario": "NOT_STARTED",
+   "completion": 0.0,
+   "expected_status": "NOT_OBSERVED",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  },
+  "SPAN-13_Mark_3_4": {
+   "type": "LaneLine",
+   "scenario": "NOT_STARTED",
+   "completion": 0.0,
+   "expected_status": "NOT_OBSERVED",
+   "t_mm": [
+    0,
+    0,
+    0
+   ],
+   "r_deg": [
+    0,
+    0,
+    0
+   ],
+   "d_mm": [
+    0,
+    0,
+    0
+   ]
+  }
+ }
+}

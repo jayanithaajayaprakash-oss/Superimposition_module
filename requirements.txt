@@ -1,0 +1,17 @@
+# Module 2: Flyover Planned-vs-Actual Verification — Python Dependencies
+# Install with: pip install -r requirements.txt
+
+numpy>=2.0            # Vectorised linear algebra, Kabsch SVD, and numerical arrays
+scipy>=1.13           # cKDTree spatial queries for coverage, clutter, and fallback labelling
+pandas>=2.2           # CSV ingestion, grouping, and tabular preprocessing
+openpyxl==3.1.5       # Reading/writing the 10-sheet AEI Excel report template and formulas
+pyyaml>=6.0           # Parsing config.yaml settings
+trimesh==4.6.13       # 3D mesh handling, closest-point queries, slicing, and GLB export
+shapely>=2.1          # Minimum rotated rectangle for local route-aligned element frames
+mapbox_earcut>=1.0.3  # Polygon earcut triangulation used to cap sliced meshes
+matplotlib>=3.9       # Rendering the deviation heatmap colourbar legend PNG
+pytest>=8.0           # Automated test suite (tests/test_module2.py)
+laspy[lazrs]>=2.5     # Reading actual LiDAR scans in .las / .laz format
+
+# Note: open_in_blender.py imports `bpy` and `mathutils`, which ship inside
+# Blender itself (4.2+) and are not installed via pip.

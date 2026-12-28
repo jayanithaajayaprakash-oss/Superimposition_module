@@ -1,0 +1,38 @@
+# =============================================================================
+# Module 2: Flyover Planned-vs-Actual Verification Configuration
+# Purpose: User-editable project metadata, illustrative tolerance limits,
+#          visualization colours, synthetic scenario ratios, and input column
+#          aliases loaded by src/config.py.
+# IMPORTANT: Every tolerance below is ILLUSTRATIVE, NOT an approved specification.
+# =============================================================================
+
+# Project and survey mission metadata recorded in reports and run provenance
+project: {id: PRJ-001, name: "Flyover LHS Carriageway (SYNTHETIC LiDAR demo)", mission: M-SIM-001, survey_date: "2026-12-26"}
+
+# Geometric tolerance limits in millimetres (per-type entries override `default`)
+# Asymmetric dimensional tolerances are supported (dim_lower_mm != -dim_upper_mm).
+tolerances:   # mm
+  default:   {horizontal_mm: 30, vertical_mm: 20, dim_lower_mm: -15, dim_upper_mm: 15, tilt_mm: 30, rmse_mm: 15}
+  I-Girder:  {dim_upper_mm: 20}
+  Deck:      {dim_lower_mm: -10, dim_upper_mm: 20}
+  LaneLine:  {horizontal_mm: 50, vertical_mm: 30, dim_lower_mm: -30, dim_upper_mm: 30, tilt_mm: 50}
+  EdgeLine:  {horizontal_mm: 50, vertical_mm: 30, dim_lower_mm: -30, dim_upper_mm: 30, tilt_mm: 50}
+
+# sRGB hex colours for GLB 3D model materials (converted to linear RGBA on export)
+glb_colors: {PLANNED: "#808080", COMPLETED_OK: "#2ECC71", DEVIATION: "#E74C3C", IN_PROGRESS: "#3498DB"}
+
+# RGB hex cell fills (without '#') for Excel report status shading
+excel_fills: {COMPLETED_OK: "92D050", DEVIATION: "FF6B6B", IN_PROGRESS: "FFE066", MISSING: "F4B183"}
+
+# Fractions of elements assigned each synthetic condition by mock_lidar_generator.py
+mock: {deviated: 0.22, in_progress: 0.28, unstarted: 0.04}
+
+# Input CSV column aliasing: canonical_name -> accepted case-insensitive alternatives
+column_aliases:
+  element: [element_id, component, component_id]
+  type: [element_type, category]
+  vertex: [vertex_id, vertex_index]
+  X_m: [x, X_m]
+  Y_m: [y, Y_m]
+  Z_m: [z, Z_m]
+  datum_Z_m: [datum_z]

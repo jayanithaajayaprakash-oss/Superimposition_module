@@ -1,0 +1,2202 @@
+[
+ {
+  "key": "A1_Pile_3|DEVIATION",
+  "element": "A1_Pile_3",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "A1_Abutment|QUALITY",
+  "element": "A1_Abutment",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.17",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "P1_Pile_6|DEVIATION",
+  "element": "P1_Pile_6",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "P1_Pier|DEVIATION",
+  "element": "P1_Pier",
+  "category": "DEVIATION",
+  "severity": "CRITICAL",
+  "message": "length_change outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "P1_PierCap|QUALITY",
+  "element": "P1_PierCap",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.31",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "P2_Pile_1|DEVIATION",
+  "element": "P2_Pile_1",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "P2_Pile_3|DEVIATION",
+  "element": "P2_Pile_3",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "P2_PierCap|DEVIATION",
+  "element": "P2_PierCap",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "vertical_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "P4_Pile_6|DEVIATION",
+  "element": "P4_Pile_6",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "P4_PileCap|DEVIATION",
+  "element": "P4_PileCap",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "P4_Pier|DEVIATION",
+  "element": "P4_Pier",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "tilt outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "P4_PierCap|QUALITY",
+  "element": "P4_PierCap",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.31",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "P5_PileCap|DEVIATION",
+  "element": "P5_PileCap",
+  "category": "DEVIATION",
+  "severity": "CRITICAL",
+  "message": "length_change outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "P5_PierCap|DEVIATION",
+  "element": "P5_PierCap",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "vertical_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "P6_Pile_3|DEVIATION",
+  "element": "P6_Pile_3",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "P6_Pile_5|DEVIATION",
+  "element": "P6_Pile_5",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "P6_Pile_6|DEVIATION",
+  "element": "P6_Pile_6",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "P6_PierCap|DEVIATION",
+  "element": "P6_PierCap",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "P7_Pile_2|DEVIATION",
+  "element": "P7_Pile_2",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "P7_Pile_3|DEVIATION",
+  "element": "P7_Pile_3",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "P7_Pile_4|DEVIATION",
+  "element": "P7_Pile_4",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "P7_Pile_6|DEVIATION",
+  "element": "P7_Pile_6",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "P7_Pier|DEVIATION",
+  "element": "P7_Pier",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "P7_PierCap|QUALITY",
+  "element": "P7_PierCap",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.31",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "P8_Pile_3|DEVIATION",
+  "element": "P8_Pile_3",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "P8_PierCap|DEVIATION",
+  "element": "P8_PierCap",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "vertical_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "P8_PierCap|QUALITY",
+  "element": "P8_PierCap",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.31",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "P9_Pile_4|DEVIATION",
+  "element": "P9_Pile_4",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "P10_Pile_3|DEVIATION",
+  "element": "P10_Pile_3",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "P10_Pier|DEVIATION",
+  "element": "P10_Pier",
+  "category": "DEVIATION",
+  "severity": "CRITICAL",
+  "message": "length_change outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "P10_PierCap|DEVIATION",
+  "element": "P10_PierCap",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "P12_Pile_1|DEVIATION",
+  "element": "P12_Pile_1",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "P12_Pile_3|DEVIATION",
+  "element": "P12_Pile_3",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "P12_Pile_5|DEVIATION",
+  "element": "P12_Pile_5",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "P12_Pile_6|DEVIATION",
+  "element": "P12_Pile_6",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "P12_PileCap|QUALITY",
+  "element": "P12_PileCap",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.35",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "P12_PierCap|QUALITY",
+  "element": "P12_PierCap",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.37",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "P13_PileCap|QUALITY",
+  "element": "P13_PileCap",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.36",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "P13_PierCap|QUALITY",
+  "element": "P13_PierCap",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.31",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "P14_PileCap|QUALITY",
+  "element": "P14_PileCap",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.33",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "P14_PierCap|QUALITY",
+  "element": "P14_PierCap",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.35",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "P15_PileCap|QUALITY",
+  "element": "P15_PileCap",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.34",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "P15_Pier|QUALITY",
+  "element": "P15_Pier",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.44",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-01_G1|QUALITY",
+  "element": "SPAN-01_G1",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.23",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-01_G1_A1_Pedestal|DEVIATION",
+  "element": "SPAN-01_G1_A1_Pedestal",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-01_G1_A1_Bearing|MISSING",
+  "element": "SPAN-01_G1_A1_Bearing",
+  "category": "MISSING",
+  "severity": "HIGH",
+  "message": "No scan points; absence is NOT verified; Dependent element observed: SPAN-01_G1",
+  "owner": "Site Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-01_G1_P1_Bearing|MISSING",
+  "element": "SPAN-01_G1_P1_Bearing",
+  "category": "MISSING",
+  "severity": "HIGH",
+  "message": "No scan points; absence is NOT verified; Dependent element observed: SPAN-01_G1",
+  "owner": "Site Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-01_G2|QUALITY",
+  "element": "SPAN-01_G2",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.23",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-01_G2_A1_Bearing|DEVIATION",
+  "element": "SPAN-01_G2_A1_Bearing",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-01_G2_P1_Bearing|DEVIATION",
+  "element": "SPAN-01_G2_P1_Bearing",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-01_G3|DEVIATION",
+  "element": "SPAN-01_G3",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-01_G3|QUALITY",
+  "element": "SPAN-01_G3",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.23",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-01_G3_A1_Bearing|DEVIATION",
+  "element": "SPAN-01_G3_A1_Bearing",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-01_G3_P1_Bearing|DEVIATION",
+  "element": "SPAN-01_G3_P1_Bearing",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-01_G4|QUALITY",
+  "element": "SPAN-01_G4",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.23",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-01_G4_A1_Pedestal|DEVIATION",
+  "element": "SPAN-01_G4_A1_Pedestal",
+  "category": "DEVIATION",
+  "severity": "CRITICAL",
+  "message": "length_change outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-01_G4_A1_Bearing|DEVIATION",
+  "element": "SPAN-01_G4_A1_Bearing",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-01_Deck|DEVIATION",
+  "element": "SPAN-01_Deck",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-01_Deck|QUALITY",
+  "element": "SPAN-01_Deck",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.05",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-01_Pavement|QUALITY",
+  "element": "SPAN-01_Pavement",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.06",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-01_Edge_1|DEVIATION",
+  "element": "SPAN-01_Edge_1",
+  "category": "DEVIATION",
+  "severity": "LOW",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-01_Mark_2_1|DEVIATION",
+  "element": "SPAN-01_Mark_2_1",
+  "category": "DEVIATION",
+  "severity": "LOW",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-01_Mark_2_2|DEVIATION",
+  "element": "SPAN-01_Mark_2_2",
+  "category": "DEVIATION",
+  "severity": "LOW",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-01_Mark_2_4|DEVIATION",
+  "element": "SPAN-01_Mark_2_4",
+  "category": "DEVIATION",
+  "severity": "LOW",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-01_Mark_3_0|DEVIATION",
+  "element": "SPAN-01_Mark_3_0",
+  "category": "DEVIATION",
+  "severity": "LOW",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-01_Mark_3_3|DEVIATION",
+  "element": "SPAN-01_Mark_3_3",
+  "category": "DEVIATION",
+  "severity": "LOW",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-02_G1|QUALITY",
+  "element": "SPAN-02_G1",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.22",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-02_G2|QUALITY",
+  "element": "SPAN-02_G2",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.22",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-02_G2_P1_Bearing|DEVIATION",
+  "element": "SPAN-02_G2_P1_Bearing",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-02_G3|QUALITY",
+  "element": "SPAN-02_G3",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.22",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-02_G3_P1_Pedestal|DEVIATION",
+  "element": "SPAN-02_G3_P1_Pedestal",
+  "category": "DEVIATION",
+  "severity": "CRITICAL",
+  "message": "length_change outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-02_G4|QUALITY",
+  "element": "SPAN-02_G4",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.23",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-02_G4_P1_Pedestal|DEVIATION",
+  "element": "SPAN-02_G4_P1_Pedestal",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-02_G4_P1_Bearing|DEVIATION",
+  "element": "SPAN-02_G4_P1_Bearing",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-02_Deck|QUALITY",
+  "element": "SPAN-02_Deck",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.05",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-02_Pavement|QUALITY",
+  "element": "SPAN-02_Pavement",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.06",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-02_Barrier_-1|DEVIATION",
+  "element": "SPAN-02_Barrier_-1",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-02_Mark_1_4|DEVIATION",
+  "element": "SPAN-02_Mark_1_4",
+  "category": "DEVIATION",
+  "severity": "LOW",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-03_G1|DEVIATION",
+  "element": "SPAN-03_G1",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-03_G1|QUALITY",
+  "element": "SPAN-03_G1",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.22",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-03_G1_P2_Pedestal|DEVIATION",
+  "element": "SPAN-03_G1_P2_Pedestal",
+  "category": "DEVIATION",
+  "severity": "CRITICAL",
+  "message": "length_change outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-03_G1_P4_Bearing|DEVIATION",
+  "element": "SPAN-03_G1_P4_Bearing",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-03_G2|DEVIATION",
+  "element": "SPAN-03_G2",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "vertical_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-03_G2|QUALITY",
+  "element": "SPAN-03_G2",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.22",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-03_G3|DEVIATION",
+  "element": "SPAN-03_G3",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-03_G3|QUALITY",
+  "element": "SPAN-03_G3",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.22",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-03_G3_P4_Pedestal|DEVIATION",
+  "element": "SPAN-03_G3_P4_Pedestal",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-03_G3_P4_Bearing|DEVIATION",
+  "element": "SPAN-03_G3_P4_Bearing",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-03_G4|QUALITY",
+  "element": "SPAN-03_G4",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.22",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-03_G4_P4_Pedestal|DEVIATION",
+  "element": "SPAN-03_G4_P4_Pedestal",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-03_Deck|DEVIATION",
+  "element": "SPAN-03_Deck",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-03_Deck|QUALITY",
+  "element": "SPAN-03_Deck",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.05",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-03_Pavement|QUALITY",
+  "element": "SPAN-03_Pavement",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.06",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-03_Barrier_-1|DEVIATION",
+  "element": "SPAN-03_Barrier_-1",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-03_Edge_-1|DEVIATION",
+  "element": "SPAN-03_Edge_-1",
+  "category": "DEVIATION",
+  "severity": "LOW",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-03_Mark_1_1|DEVIATION",
+  "element": "SPAN-03_Mark_1_1",
+  "category": "DEVIATION",
+  "severity": "LOW",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-03_Mark_1_2|DEVIATION",
+  "element": "SPAN-03_Mark_1_2",
+  "category": "DEVIATION",
+  "severity": "LOW",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-03_Mark_1_4|DEVIATION",
+  "element": "SPAN-03_Mark_1_4",
+  "category": "DEVIATION",
+  "severity": "LOW",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-03_Mark_2_1|DEVIATION",
+  "element": "SPAN-03_Mark_2_1",
+  "category": "DEVIATION",
+  "severity": "LOW",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-03_Mark_3_3|DEVIATION",
+  "element": "SPAN-03_Mark_3_3",
+  "category": "DEVIATION",
+  "severity": "LOW",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-04_G1|DEVIATION",
+  "element": "SPAN-04_G1",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "vertical_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-04_G1|QUALITY",
+  "element": "SPAN-04_G1",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.23",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-04_G1_P4_Pedestal|DEVIATION",
+  "element": "SPAN-04_G1_P4_Pedestal",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-04_G1_P4_Bearing|DEVIATION",
+  "element": "SPAN-04_G1_P4_Bearing",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-04_G1_P5_Pedestal|DEVIATION",
+  "element": "SPAN-04_G1_P5_Pedestal",
+  "category": "DEVIATION",
+  "severity": "CRITICAL",
+  "message": "length_change outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-04_G1_P5_Bearing|DEVIATION",
+  "element": "SPAN-04_G1_P5_Bearing",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-04_G2|QUALITY",
+  "element": "SPAN-04_G2",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.23",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-04_G2_P5_Pedestal|DEVIATION",
+  "element": "SPAN-04_G2_P5_Pedestal",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-04_G3|QUALITY",
+  "element": "SPAN-04_G3",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.22",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-04_G3_P4_Bearing|DEVIATION",
+  "element": "SPAN-04_G3_P4_Bearing",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-04_G4|QUALITY",
+  "element": "SPAN-04_G4",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.22",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-04_G4_P4_Pedestal|DEVIATION",
+  "element": "SPAN-04_G4_P4_Pedestal",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "length_change outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-04_G4_P4_Bearing|DEVIATION",
+  "element": "SPAN-04_G4_P4_Bearing",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-04_G4_P5_Bearing|DEVIATION",
+  "element": "SPAN-04_G4_P5_Bearing",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-04_Deck|QUALITY",
+  "element": "SPAN-04_Deck",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.05",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-04_Pavement|QUALITY",
+  "element": "SPAN-04_Pavement",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.06",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-04_Barrier_1|DEVIATION",
+  "element": "SPAN-04_Barrier_1",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-04_Mark_1_1|DEVIATION",
+  "element": "SPAN-04_Mark_1_1",
+  "category": "DEVIATION",
+  "severity": "LOW",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-04_Mark_1_2|DEVIATION",
+  "element": "SPAN-04_Mark_1_2",
+  "category": "DEVIATION",
+  "severity": "LOW",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-04_Mark_3_2|DEVIATION",
+  "element": "SPAN-04_Mark_3_2",
+  "category": "DEVIATION",
+  "severity": "LOW",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-05_G1|DEVIATION",
+  "element": "SPAN-05_G1",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-05_G1|QUALITY",
+  "element": "SPAN-05_G1",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.22",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-05_G1_P5_Pedestal|DEVIATION",
+  "element": "SPAN-05_G1_P5_Pedestal",
+  "category": "DEVIATION",
+  "severity": "CRITICAL",
+  "message": "length_change outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-05_G1_P6_Pedestal|DEVIATION",
+  "element": "SPAN-05_G1_P6_Pedestal",
+  "category": "DEVIATION",
+  "severity": "CRITICAL",
+  "message": "length_change outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-05_G2|QUALITY",
+  "element": "SPAN-05_G2",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.22",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-05_G3|QUALITY",
+  "element": "SPAN-05_G3",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.22",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-05_G3_P5_Bearing|DEVIATION",
+  "element": "SPAN-05_G3_P5_Bearing",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-05_G4|QUALITY",
+  "element": "SPAN-05_G4",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.22",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-05_G4_P6_Bearing|DEVIATION",
+  "element": "SPAN-05_G4_P6_Bearing",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-05_Deck|QUALITY",
+  "element": "SPAN-05_Deck",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.05",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-05_Pavement|DEVIATION",
+  "element": "SPAN-05_Pavement",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-05_Pavement|QUALITY",
+  "element": "SPAN-05_Pavement",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.06",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-05_Barrier_-1|DEVIATION",
+  "element": "SPAN-05_Barrier_-1",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-05_Edge_-1|DEVIATION",
+  "element": "SPAN-05_Edge_-1",
+  "category": "DEVIATION",
+  "severity": "LOW",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-05_Edge_1|DEVIATION",
+  "element": "SPAN-05_Edge_1",
+  "category": "DEVIATION",
+  "severity": "LOW",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-05_Mark_1_1|DEVIATION",
+  "element": "SPAN-05_Mark_1_1",
+  "category": "DEVIATION",
+  "severity": "LOW",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-05_Mark_2_1|DEVIATION",
+  "element": "SPAN-05_Mark_2_1",
+  "category": "DEVIATION",
+  "severity": "LOW",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-05_Mark_2_2|DEVIATION",
+  "element": "SPAN-05_Mark_2_2",
+  "category": "DEVIATION",
+  "severity": "LOW",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-05_Mark_3_0|DEVIATION",
+  "element": "SPAN-05_Mark_3_0",
+  "category": "DEVIATION",
+  "severity": "LOW",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-05_Mark_3_2|DEVIATION",
+  "element": "SPAN-05_Mark_3_2",
+  "category": "DEVIATION",
+  "severity": "LOW",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-06_G1|DEVIATION",
+  "element": "SPAN-06_G1",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-06_G1|QUALITY",
+  "element": "SPAN-06_G1",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.22",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-06_G1_P6_Pedestal|DEVIATION",
+  "element": "SPAN-06_G1_P6_Pedestal",
+  "category": "DEVIATION",
+  "severity": "CRITICAL",
+  "message": "length_change outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-06_G1_P6_Bearing|DEVIATION",
+  "element": "SPAN-06_G1_P6_Bearing",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-06_G2|QUALITY",
+  "element": "SPAN-06_G2",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.22",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-06_G3|DEVIATION",
+  "element": "SPAN-06_G3",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "vertical_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-06_G3|QUALITY",
+  "element": "SPAN-06_G3",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.22",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-06_G3_P6_Pedestal|DEVIATION",
+  "element": "SPAN-06_G3_P6_Pedestal",
+  "category": "DEVIATION",
+  "severity": "CRITICAL",
+  "message": "length_change outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-06_G3_P6_Bearing|DEVIATION",
+  "element": "SPAN-06_G3_P6_Bearing",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-06_G3_P7_Pedestal|DEVIATION",
+  "element": "SPAN-06_G3_P7_Pedestal",
+  "category": "DEVIATION",
+  "severity": "CRITICAL",
+  "message": "length_change outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-06_G4|QUALITY",
+  "element": "SPAN-06_G4",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.22",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-06_G4_P6_Pedestal|DEVIATION",
+  "element": "SPAN-06_G4_P6_Pedestal",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-06_G4_P7_Pedestal|DEVIATION",
+  "element": "SPAN-06_G4_P7_Pedestal",
+  "category": "DEVIATION",
+  "severity": "CRITICAL",
+  "message": "length_change outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-06_Deck|QUALITY",
+  "element": "SPAN-06_Deck",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.05",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-06_Pavement|QUALITY",
+  "element": "SPAN-06_Pavement",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.06",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-06_Edge_-1|DEVIATION",
+  "element": "SPAN-06_Edge_-1",
+  "category": "DEVIATION",
+  "severity": "LOW",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-06_Mark_1_1|DEVIATION",
+  "element": "SPAN-06_Mark_1_1",
+  "category": "DEVIATION",
+  "severity": "LOW",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-06_Mark_1_4|DEVIATION",
+  "element": "SPAN-06_Mark_1_4",
+  "category": "DEVIATION",
+  "severity": "LOW",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-06_Mark_2_3|DEVIATION",
+  "element": "SPAN-06_Mark_2_3",
+  "category": "DEVIATION",
+  "severity": "LOW",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-06_Mark_3_4|DEVIATION",
+  "element": "SPAN-06_Mark_3_4",
+  "category": "DEVIATION",
+  "severity": "LOW",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-07_G1|QUALITY",
+  "element": "SPAN-07_G1",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.22",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-07_G1_P7_Bearing|DEVIATION",
+  "element": "SPAN-07_G1_P7_Bearing",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-07_G1_P8_Bearing|DEVIATION",
+  "element": "SPAN-07_G1_P8_Bearing",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-07_G2|DEVIATION",
+  "element": "SPAN-07_G2",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "vertical_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-07_G2|QUALITY",
+  "element": "SPAN-07_G2",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.23",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-07_G2_P7_Pedestal|DEVIATION",
+  "element": "SPAN-07_G2_P7_Pedestal",
+  "category": "DEVIATION",
+  "severity": "CRITICAL",
+  "message": "length_change outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-07_G2_P7_Bearing|DEVIATION",
+  "element": "SPAN-07_G2_P7_Bearing",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-07_G2_P8_Bearing|DEVIATION",
+  "element": "SPAN-07_G2_P8_Bearing",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-07_G3|QUALITY",
+  "element": "SPAN-07_G3",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.22",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-07_G3_P7_Pedestal|DEVIATION",
+  "element": "SPAN-07_G3_P7_Pedestal",
+  "category": "DEVIATION",
+  "severity": "CRITICAL",
+  "message": "length_change outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-07_G3_P8_Bearing|DEVIATION",
+  "element": "SPAN-07_G3_P8_Bearing",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-07_G4|DEVIATION",
+  "element": "SPAN-07_G4",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-07_G4|QUALITY",
+  "element": "SPAN-07_G4",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.22",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-07_G4_P7_Pedestal|DEVIATION",
+  "element": "SPAN-07_G4_P7_Pedestal",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "length_change outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-07_G4_P8_Pedestal|DEVIATION",
+  "element": "SPAN-07_G4_P8_Pedestal",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-07_Deck|QUALITY",
+  "element": "SPAN-07_Deck",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.05",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-07_Pavement|DEVIATION",
+  "element": "SPAN-07_Pavement",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-07_Pavement|QUALITY",
+  "element": "SPAN-07_Pavement",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.06",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-07_Edge_1|DEVIATION",
+  "element": "SPAN-07_Edge_1",
+  "category": "DEVIATION",
+  "severity": "LOW",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-07_Mark_2_1|DEVIATION",
+  "element": "SPAN-07_Mark_2_1",
+  "category": "DEVIATION",
+  "severity": "LOW",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-07_Mark_2_3|DEVIATION",
+  "element": "SPAN-07_Mark_2_3",
+  "category": "DEVIATION",
+  "severity": "LOW",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-07_Mark_3_2|DEVIATION",
+  "element": "SPAN-07_Mark_3_2",
+  "category": "DEVIATION",
+  "severity": "LOW",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-08_G1|DEVIATION",
+  "element": "SPAN-08_G1",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-08_G1|QUALITY",
+  "element": "SPAN-08_G1",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.22",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-08_G1_P8_Pedestal|DEVIATION",
+  "element": "SPAN-08_G1_P8_Pedestal",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-08_G2|DEVIATION",
+  "element": "SPAN-08_G2",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "vertical_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-08_G2|QUALITY",
+  "element": "SPAN-08_G2",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.22",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-08_G2_P9_Pedestal|DEVIATION",
+  "element": "SPAN-08_G2_P9_Pedestal",
+  "category": "DEVIATION",
+  "severity": "CRITICAL",
+  "message": "length_change outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-08_G3|QUALITY",
+  "element": "SPAN-08_G3",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.23",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-08_G3_P8_Pedestal|DEVIATION",
+  "element": "SPAN-08_G3_P8_Pedestal",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-08_G4|DEVIATION",
+  "element": "SPAN-08_G4",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-08_G4|QUALITY",
+  "element": "SPAN-08_G4",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.22",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-08_Deck|QUALITY",
+  "element": "SPAN-08_Deck",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.05",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-08_Pavement|DEVIATION",
+  "element": "SPAN-08_Pavement",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-08_Pavement|QUALITY",
+  "element": "SPAN-08_Pavement",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.06",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-08_Mark_1_3|DEVIATION",
+  "element": "SPAN-08_Mark_1_3",
+  "category": "DEVIATION",
+  "severity": "LOW",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-08_Mark_3_1|DEVIATION",
+  "element": "SPAN-08_Mark_3_1",
+  "category": "DEVIATION",
+  "severity": "LOW",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-08_Mark_3_3|DEVIATION",
+  "element": "SPAN-08_Mark_3_3",
+  "category": "DEVIATION",
+  "severity": "LOW",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-09_G1|DEVIATION",
+  "element": "SPAN-09_G1",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-09_G1|QUALITY",
+  "element": "SPAN-09_G1",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.23",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-09_G2|QUALITY",
+  "element": "SPAN-09_G2",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.22",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-09_G2_P9_Pedestal|DEVIATION",
+  "element": "SPAN-09_G2_P9_Pedestal",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-09_G2_P10_Pedestal|DEVIATION",
+  "element": "SPAN-09_G2_P10_Pedestal",
+  "category": "DEVIATION",
+  "severity": "CRITICAL",
+  "message": "length_change outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-09_G2_P10_Bearing|DEVIATION",
+  "element": "SPAN-09_G2_P10_Bearing",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-09_G3|QUALITY",
+  "element": "SPAN-09_G3",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.22",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-09_G3_P9_Pedestal|DEVIATION",
+  "element": "SPAN-09_G3_P9_Pedestal",
+  "category": "DEVIATION",
+  "severity": "CRITICAL",
+  "message": "length_change outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-09_G3_P9_Bearing|DEVIATION",
+  "element": "SPAN-09_G3_P9_Bearing",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-09_G4|QUALITY",
+  "element": "SPAN-09_G4",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.22",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-09_G4_P10_Pedestal|DEVIATION",
+  "element": "SPAN-09_G4_P10_Pedestal",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-09_Deck|QUALITY",
+  "element": "SPAN-09_Deck",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.05",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-09_Pavement|DEVIATION",
+  "element": "SPAN-09_Pavement",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-09_Pavement|QUALITY",
+  "element": "SPAN-09_Pavement",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.06",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-09_Barrier_-1|DEVIATION",
+  "element": "SPAN-09_Barrier_-1",
+  "category": "DEVIATION",
+  "severity": "HIGH",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-09_Edge_-1|DEVIATION",
+  "element": "SPAN-09_Edge_-1",
+  "category": "DEVIATION",
+  "severity": "LOW",
+  "message": "horizontal_offset outside tolerance",
+  "owner": "Survey Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-10_Deck|QUALITY",
+  "element": "SPAN-10_Deck",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.14",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-10_Pavement|QUALITY",
+  "element": "SPAN-10_Pavement",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.11",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-11_Deck|QUALITY",
+  "element": "SPAN-11_Deck",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.11",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-11_Pavement|QUALITY",
+  "element": "SPAN-11_Pavement",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.10",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-12_Deck|QUALITY",
+  "element": "SPAN-12_Deck",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.11",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ },
+ {
+  "key": "SPAN-12_Pavement|QUALITY",
+  "element": "SPAN-12_Pavement",
+  "category": "QUALITY",
+  "severity": "MEDIUM",
+  "message": "lowest indicator density=0.13",
+  "owner": "Drone Operations Engineer",
+  "acknowledged_by": null,
+  "occurrences": 1
+ }
+]
