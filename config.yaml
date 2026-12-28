@@ -1,8 +1,7 @@
 # =============================================================================
 # Module 2: Flyover Planned-vs-Actual Verification Configuration
 # Purpose: User-editable project metadata, illustrative tolerance limits,
-#          visualization colours, synthetic scenario ratios, and input column
-#          aliases loaded by src/config.py.
+#          visualization colours, and input column aliases loaded by src/config.py.
 # IMPORTANT: Every tolerance below is ILLUSTRATIVE, NOT an approved specification.
 # =============================================================================
 
@@ -23,9 +22,6 @@ glb_colors: {PLANNED: "#808080", COMPLETED_OK: "#2ECC71", DEVIATION: "#E74C3C", 
 
 # RGB hex cell fills (without '#') for Excel report status shading
 excel_fills: {COMPLETED_OK: "92D050", DEVIATION: "FF6B6B", IN_PROGRESS: "FFE066", MISSING: "F4B183"}
-
-# Fractions of elements assigned each synthetic condition by mock_lidar_generator.py
-mock: {deviated: 0.22, in_progress: 0.28, unstarted: 0.04}
 
 # Input CSV column aliasing: canonical_name -> accepted case-insensitive alternatives
 column_aliases:

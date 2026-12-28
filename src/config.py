@@ -2,8 +2,8 @@
 
 Purpose:
     Combines user-editable values from `config.yaml` (project metadata,
-    illustrative tolerances, colours, mock ratios, column aliases) with
-    engineering and algorithm constants used across the pipeline.
+    illustrative tolerances, colours, column aliases) with engineering and
+    algorithm constants used across the pipeline.
 
 Notes:
     - All tolerances in `config.yaml` are ILLUSTRATIVE demo rules, NOT
@@ -51,17 +51,10 @@ DESIGN = dict(
 ALLOW_UNAPPROVED_BASELINE = True
 
 # ---------------------------------------------------------------------------
-# Synthetic LiDAR generator and survey uncertainty constants
+# Survey uncertainty constants
 # ---------------------------------------------------------------------------
-SEED = 42                       # Fixed RNG seed for reproducible mock scenarios
-NOISE_SIGMA_M = 0.005           # Gaussian scan noise std dev (3-sigma = 15 mm)
-CONTROL_NOISE_M = 0.002         # Control-point survey noise std dev (2 mm)
+NOISE_SIGMA_M = 0.005           # Nominal scan noise std dev (3-sigma = 15 mm)
 REGISTRATION_U_M = 0.003        # Baseline registration uncertainty (3 mm, 1-sigma)
-# Simulated rigid offset between raw scan frame and design frame
-SCAN_OFFSET = dict(t=(0.120, -0.080, 0.050), yaw_deg=0.030)
-CLUTTER_FRACTION = 0.02         # Fraction of synthetic clutter points (scaffolding/plant)
-POINTS_PER_M2, MIN_POINTS, MAX_POINTS = 60, 500, 1800  # Surface sampling bounds
-DROPOUT = 0.03                  # Random point dropout fraction (3%)
 
 # ---------------------------------------------------------------------------
 # Geometric evaluation and classification thresholds
@@ -93,11 +86,10 @@ BURIED_TYPES = {"Pile", "PileCap"}
 SCAN_BURIED = True              # Demo assumes piles/caps were captured while exposed
 
 # ---------------------------------------------------------------------------
-# Visualization colours, mock ratios, and CSV schema aliases
+# Visualization colours and CSV schema aliases
 # ---------------------------------------------------------------------------
 STATUS_COLORS = _Y["glb_colors"]        # Hex colours for GLB status materials
 EXCEL_FILLS = _Y["excel_fills"]         # RGB hex fills for Excel status rows
-MOCK = _Y["mock"]                       # Fractions of deviated / in-progress / unstarted elements
 COLUMN_ALIASES = _Y["column_aliases"]   # Canonical column -> accepted input aliases
 EXAGGERATION = 10                       # Scale factor for the exaggerated deviation GLB
 

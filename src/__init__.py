@@ -17,7 +17,6 @@ Module index:
     quality              - Stage 8 quality scoring, alerts, benchmark, repeatability.
     glb_exporter         - Colour-coded GLB, exaggerated GLB, and deviation heatmap export.
     excel_reporter       - Populates the 10-sheet AEI Excel report template.
-    mock_lidar_generator - Synthetic as-built LiDAR generator with ground-truth manifest.
     review               - Append-only, SHA-256 hash-chained human review audit log.
     checks               - Automated per-story sanity checks against pipeline outputs.
     traceability         - Stage 7-8 requirements traceability matrix generator.

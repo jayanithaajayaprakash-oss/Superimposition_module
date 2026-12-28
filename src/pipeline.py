@@ -5,26 +5,23 @@ Purpose:
       1. Load & validate planned baseline (`schema_loader.load`).
       2. Register scan, fit elements, compute deviations & progress (`deviation_analyzer.analyse`).
       3. Score element/dataset quality, confidence metadata, and alerts (`score_and_alert`).
-      4. Optionally benchmark against mock ground truth and run a repeat epoch (`run_benchmark`).
-      5. Write ONLY the 5 required outputs to `cfg.OUT`:
+      4. Write ONLY the 5 required outputs to `cfg.OUT`:
          - `alerts.json`
          - `deviation_metrics.json`
          - `element_deviations.csv`
          - `superimposition_report.xlsx`
          - `superimposition_visual.glb`
-      6. Remove any other leftover files/folders in `cfg.OUT` and print console summary.
+      5. Remove any other leftover files/folders in `cfg.OUT` and print console summary.
 """
 import csv
 import json
 import shutil
-import tempfile
 import time
 from pathlib import Path
 
 from . import config as cfg
 from . import excel_reporter, glb_exporter, quality, review
 from .deviation_analyzer import analyse, summarise
-from .mock_lidar_generator import generate
 from .schema_loader import load
 
 # Strict allow-list of files permitted inside cfg.OUT after every pipeline run
@@ -93,28 +90,15 @@ def score_and_alert(results, reg, log):
     return alert_list
 
 
-def run_benchmark(actual, elements, supports, results, scan, repeat, say):
-    """Run optional ground-truth benchmarking and second-epoch repeatability test.
-
-    Only executes when `<actual>.ground_truth.json` exists and matches all element IDs.
-    """
+def run_benchmark(actual, elements, results, scan):
+    """Run optional benchmarking when a matching `<actual>.ground_truth.json` sidecar exists."""
     truth_file = actual.with_suffix(".ground_truth.json")
     if not truth_file.exists():
-        return None, None
+        return None
     truth = json.loads(truth_file.read_text())
     if set(truth["elements"]) != set(results):
-        return None, None
-
-    bench = quality.benchmark(results, truth, scan[2], scan[0], elements)
-    repeat_result = None
-    if repeat:
-        say("Second mock epoch for repeatability")
-        with tempfile.TemporaryDirectory() as tmp:
-            epoch = Path(tmp) / "repeat.csv"
-            generate(elements, supports, epoch, seed=cfg.SEED + 1)
-            second = analyse(elements, supports, epoch)[0]["elements"]
-        repeat_result = quality.repeatability(results, second)
-    return bench, repeat_result
+        return None
+    return quality.benchmark(results, truth, scan[2], scan[0], elements)
 
 
 def write_tabular_outputs(results, log, project, alert_list):
@@ -162,8 +146,8 @@ def enforce_output_allowlist():
 # Public pipeline entry point
 # ---------------------------------------------------------------------------
 
-def run(planned, actual, repeat=True):
-    """Execute the full Module 2 verification pipeline and return project summary metrics."""
+def run(planned, actual):
+    """Execute the full verification pipeline and return project summary metrics."""
     start = time.time()
     say = lambda m: print(f"[{time.time() - start:6.1f}s] {m}", flush=True)
     cfg.OUT.mkdir(parents=True, exist_ok=True)
@@ -182,8 +166,8 @@ def run(planned, actual, repeat=True):
     log = review.read()
     alert_list = score_and_alert(results, reg, log)
 
-    # 4. Optional ground-truth benchmark and repeatability epoch
-    bench, repeat_result = run_benchmark(actual, elements, supports, results, scan, repeat, say)
+    # 4. Optional ground-truth benchmark (only if sidecar is provided)
+    bench = run_benchmark(actual, elements, results, scan)
 
     # 5. Summary aggregation & required JSON/CSV export
     summary = summarise(results)
@@ -193,7 +177,7 @@ def run(planned, actual, repeat=True):
         quality=quality.aggregate(results),
         registration=reg,
         benchmark=bench,
-        repeatability=repeat_result,
+        repeatability=None,
         alerts=len(alert_list),
     )
     write_tabular_outputs(results, log, project, alert_list)
@@ -205,5 +189,5 @@ def run(planned, actual, repeat=True):
     enforce_output_allowlist()
     console(summary, results)
     if bench:
-        say(f"Benchmark against mock ground truth: {bench['classification_accuracy']:.1%} ({bench['release_gate']})")
+        say(f"Benchmark against ground truth: {bench['classification_accuracy']:.1%} ({bench['release_gate']})")
     return project

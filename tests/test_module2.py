@@ -11,6 +11,7 @@ Run with:
 """
 import builtins
 import json
+import shutil
 import struct
 
 import numpy as np
@@ -21,50 +22,61 @@ import trimesh
 
 from src import cli, config as cfg, pipeline
 from src.deviation_analyzer import analyse_element
-from src.mock_lidar_generator import generate, sample
 from src.schema_loader import load
 
 PLANNED = cfg.ROOT / "input" / "planned_3dvertices.csv"
+ACTUAL = cfg.ROOT / "input" / "mock_actual_lidar.csv"
+CONTROL = cfg.ROOT / "input" / "mock_actual_lidar.control_points.json"
+
+
+def _sample_surface(mesh, rng, n_points=1200):
+    """Sample surface points and normals from a mesh for deviation unit tests."""
+    pts, fid = trimesh.sample.sample_surface(mesh, n_points, seed=int(rng.integers(1 << 31)))
+    return pts, mesh.face_normals[fid]
 
 
 @pytest.fixture(scope="module")
 def run(tmp_path_factory):
-    """Build a small sliced baseline, generate mock LiDAR, and run the full pipeline once."""
+    """Build a small sliced baseline and actual scan, then run the full pipeline once."""
     tmp = tmp_path_factory.mktemp("m2")
+    pattern = r"^(A1|P1|P2|P4|P12|SPAN-01|SPAN-02)(_|$)"
     for name in ("planned_3dvertices.csv", "triangles.csv", "support_centres.csv"):
         f = pd.read_csv(cfg.ROOT / "input" / name, encoding="utf-8-sig")
         key = f.support if name == "support_centres.csv" else f.element
         # Keep only a representative 2-span slice so tests finish quickly
-        keep = key.str.match(r"^(A1|P1|P2|P4|SPAN-01|SPAN-02)(_|$)")
-        f[keep].to_csv(tmp / name, index=False)
+        f[key.str.match(pattern)].to_csv(tmp / name, index=False)
 
-    els, sup, _ = load(tmp / "planned_3dvertices.csv")
-    generate(els, sup, tmp / "actual.csv")
+    scan = pd.read_csv(ACTUAL)
+    keep = scan.element_id.fillna("").astype(str).str.match(pattern)
+    scan[keep].to_csv(tmp / "actual.csv", index=False)
+    if CONTROL.exists():
+        shutil.copy(CONTROL, tmp / "actual.control_points.json")
+
     old, cfg.OUT = cfg.OUT, tmp / "out"
-    project = pipeline.run(tmp / "planned_3dvertices.csv", tmp / "actual.csv", repeat=False)
+    project = pipeline.run(tmp / "planned_3dvertices.csv", tmp / "actual.csv")
     yield tmp, project
     cfg.OUT = old
 
 
 def test_cli_asks_for_exactly_two_files(monkeypatch, tmp_path):
-    """CLI must prompt only for the planned file and actual scan, accepting defaults."""
+    """CLI must prompt only for the planned file and actual scan, then execute."""
     prompts, seen = [], {}
-    monkeypatch.setattr(builtins, "input", lambda p="": prompts.append(p) or "")
+    answers = iter([str(PLANNED), str(ACTUAL)])
+    monkeypatch.setattr(builtins, "input", lambda p="": prompts.append(p) or next(answers))
     monkeypatch.setattr(cli, "check_planned", lambda p: None)
     monkeypatch.setattr(cli, "check_actual", lambda p: None)
-    monkeypatch.setattr(cli, "DEFAULT_ACTUAL", PLANNED)
-    monkeypatch.setattr(pipeline, "run", lambda planned, actual, repeat: seen.update(p=planned, a=actual))
+    monkeypatch.setattr(pipeline, "run", lambda planned, actual: seen.update(p=planned, a=actual))
     old = cfg.OUT
     cli.main(["--output", str(tmp_path)])
     cfg.OUT = old
-    assert len(prompts) == 2 and seen["p"] == PLANNED
+    assert len(prompts) == 2 and seen["p"] == PLANNED and seen["a"] == ACTUAL
 
 
 def test_cli_rejects_bad_path(monkeypatch):
     """CLI file prompt must exit cleanly after repeated invalid file paths."""
     monkeypatch.setattr(builtins, "input", lambda p="": "nothing.csv")
     with pytest.raises(SystemExit):
-        cli.ask("x", PLANNED, lambda p: None)
+        cli.ask("x", lambda p: None)
 
 
 @pytest.mark.parametrize("shift_mm, status", [(0, "COMPLETED_OK"), (80, "DEVIATION")])
@@ -72,7 +84,7 @@ def test_deviation_math(shift_mm, status):
     """Gauss-Newton fit must recover a known transverse shift within +/- 4 mm under noise."""
     el = load(PLANNED)[0]["P1_Pier"]
     rng = np.random.default_rng(1)
-    pts, nrm = sample(el.mesh, rng)
+    pts, nrm = _sample_surface(el.mesh, rng)
     # Shift along local width axis (R[:, 1]) and add 5 mm Gaussian scan noise
     pts = pts + el.R[:, 1] * shift_mm / 1000 + rng.normal(0, 0.005, pts.shape)
     r, _ = analyse_element(el, pts, nrm)

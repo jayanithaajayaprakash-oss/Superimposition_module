@@ -344,8 +344,8 @@ def _evidence_row(pid, mid, key, r, registration, ctx):
         O=f"{r['density_pts_m2']:.0f} pts/m²", P="NOT ASSESSED",
         Q="PASS" if registration["acceptable"] else "FAIL",
         R="CLEAR" if r["coverage_pct"] >= 100 * cfg.MIN_COVERAGE else "PARTIALLY OCCLUDED",
-        S="Synthetic: no real occlusion modelled", T="SIMULATED", U="NOT ASSESSED",
-        V="NOT ASSESSED", W="PENDING", X="mock_lidar_generator.py", Y="SYNTHETIC DATA",
+        S="NOT ASSESSED", T="NOT ASSESSED", U="NOT ASSESSED",
+        V="NOT ASSESSED", W="PENDING", X="USER SUPPLIED", Y="",
     )
 
 
@@ -447,7 +447,7 @@ def build(elements, results, registration, supports, log, out_path):
         if last > 507:
             _update_summary_ranges(summary, ws.title, last)
 
-    summary["A2"] = summary["A2"].value + " SYNTHETIC LiDAR demonstration; tolerances are illustrative, not approved."
+    summary["A2"] = summary["A2"].value + " Tolerances are illustrative, not approved."
     shade(wb, results)
     summary["A3"] = (
         (summary["A3"].value or "")
